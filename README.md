@@ -50,6 +50,7 @@ Rules revision 14, November 2026 (release 1, with its DOI, holds revision 4):
 | [`test/`](test/) | The tests of the engine, the bots and the tools. |
 | [`examples/`](examples/) | Worked examples: a rule file, a played hand, a measurement, a check of the deal. |
 | [`problems/`](problems/) | Open problems for people who program or count, each with the commands to start. |
+| [`solutions/`](solutions/) | Solutions of the problems, each with its report. For now one: [a bot for card 001](solutions/001-stronger-opponent/outside-check/REPORT.md). |
 
 The journal and the documents name commands and tools. Most of them are here now, so that anyone can repeat our numbers. A few are not: they need parts that are not in this repository.
 
@@ -169,7 +170,7 @@ This repository has two licences, one for code and one for texts.
 
 | What | Licence |
 |---|---|
-| `core/`, `bots/`, `tools/`, `test/`, `package.json`, the code and level files in `examples/` (`*.mjs`, `*.json`) | MIT, see [`LICENSE-CODE`](LICENSE-CODE) |
+| `core/`, `bots/`, `tools/`, `test/`, `package.json`, the code and level files in `examples/` (`*.mjs`, `*.json`), the code in `solutions/001-stronger-opponent/outside-check/` (`*.mjs`) | MIT, see [`LICENSE-CODE`](LICENSE-CODE) |
 | `rulesets/`, `rules/`, `docs/`, `method/`, the texts in `examples/` (`*.md`), `problems/`, and our other texts | [CC BY 4.0](LICENSE) |
 | Quotations from the sources, the cards in the banner | Not ours; see below |
 
