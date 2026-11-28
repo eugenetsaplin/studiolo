@@ -2,10 +2,10 @@
   "revision": 14,
   "tag": "rules-r14",
   "rules_tag": "rules-r14",
-  "ref": "open-r14.2",
-  "ref_commit": "70888fafc4b14732e4bd1e4ae233a9c62c1933d3",
-  "commit": "70888fafc4b14732e4bd1e4ae233a9c62c1933d3",
-  "commit_date": "2026-11-28T03:38:47+01:00",
+  "ref": "open-r14.3",
+  "ref_commit": "3beecd80b8cfcd1c4021c16398f1ab28dddf31bf",
+  "commit": "3beecd80b8cfcd1c4021c16398f1ab28dddf31bf",
+  "commit_date": "2026-11-28T14:08:43+01:00",
   "tool": "export-open 2",
   "layers": [
     "rules",
@@ -296,8 +296,8 @@
     },
     {
       "path": "problems/001-stronger-opponent/TASK.md",
-      "sha256": "87835cd1f65bc9aa6603cbf892e39df1f0d22a9de06bb1bd24bbb3ca419bf9b3",
-      "bytes": 7185
+      "sha256": "4e38a8c3f050b957f0e82a58758dc92a569733e9f27b62b25d31e95de01448c6",
+      "bytes": 7965
     },
     {
       "path": "problems/002-bidding-at-permesso/TASK.md",
@@ -311,8 +311,8 @@
     },
     {
       "path": "problems/README.md",
-      "sha256": "b9b1aab913fb0f170dc1a4c0d02cb583875bf2abcfa68f6fb0de4b6e2438f6f0",
-      "bytes": 3523
+      "sha256": "fb3469200dcbf5f00fc8770b7fb4086844c837a41305b20bd8e1d6d810afaf36",
+      "bytes": 3785
     },
     {
       "path": "rules/README.md",

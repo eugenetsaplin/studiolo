@@ -1,5 +1,7 @@
 # 001. A stronger opponent for two players
 
+**A solution passed the measure on 28 November 2026.** The bot and its report are in [`solutions/001-stronger-opponent/outside-check/`](../../solutions/001-stronger-opponent/outside-check/REPORT.md). The card stays in the list: two of its five games are not taken, and a stronger bot is welcome. The numbers to beat are below.
+
 ## The problem
 
 The bot plays every game of the book by sampling the hidden cards ([`docs/BOT.md`](../../docs/BOT.md), `bots/`). Its level `strong` is not stronger than `normal` at two players. We want an opponent that is clearly stronger, so that a good player has something to climb to.
@@ -58,7 +60,7 @@ A bot written for this card during an outside check of the project was measured 
 
 The lower end of the interval is above 0.52 in three games, Trent'uno, Morto and Baronetti, so the measure is passed; Venticinque misses it by a hair, and at Sedici the bot is level with `normal`. A move is far inside the limit. We read the code before the run: it uses the card tables of `core/` (indexes, points, selectors) and falls back to our own bot in the games it does not handle; we found no file, no network, no clock and nothing carried from one game to the next.
 
-The bot is not in this repository yet. Until it is, the card stays open, and these are the numbers to beat.
+The bot is in [`solutions/001-stronger-opponent/outside-check/`](../../solutions/001-stronger-opponent/outside-check/REPORT.md): three files of code and a report. The report tells how the bot plays, what it keeps between two calls and how we checked that this changes no answer, and where the search is weak; it gives numbers on the seed `tune` that anyone can repeat. By the rule of this folder the card is solved. It stays in the list, because at Sedici the bot is level with `normal` and Venticinque is a hair under the line. These are the numbers to beat.
 
 ## How to run it
 

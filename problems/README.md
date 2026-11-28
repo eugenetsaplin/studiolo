@@ -8,11 +8,11 @@ You do not need to know the old games. You need Node 24 (nothing else to install
 
 | Card | The question in one line | How we measure |
 |---|---|---|
-| [001 A stronger opponent](001-stronger-opponent/TASK.md) | Can a bot beat our `normal` level clearly at two players? A first solution passes the measure in three games of five; it is not published here yet. | Share of games won against `normal`, 1,000 deals, and time per move |
+| [001 A stronger opponent](001-stronger-opponent/TASK.md) | Can a bot beat our `normal` level clearly at two players? Solved in three games of five by [a bot with its report](../solutions/001-stronger-opponent/outside-check/REPORT.md); a stronger one is welcome. | Share of games won against `normal`, 1,000 deals, and time per move |
 | [002 Bidding at Permesso](002-bidding-at-permesso/TASK.md) | Do the bots leave money on the table at the auction? | Money per deal against the other seats, 400 deals, at three and five seats |
 | [003 Meno for three](003-meno-short-form-for-three/TASK.md) | Closed by rules revision 14. The many-winner share of the short form came from our reading of the count. | The share fell from 44 % to 21.5 % of 200 hands when a plain card counts 1 |
 
-Cards 001 and 002 are open. Card 003 was closed by rules revision 14, and its answer is in the card.
+Card 002 is open. Card 001 has a solution that passes its measure, and a stronger one is welcome. Card 003 was closed by rules revision 14, and its answer is in the card.
 
 ## How a card is built
 
@@ -36,7 +36,7 @@ You may use any name you like, or none.
 - If the measure passes, we merge the pull request, mark the card as solved here and link the solution from the card. If we take your method into our own bot, it comes back to this repository with a later export, and we name you if you ask us to.
 - If it does not pass, we write the numbers we got on our seeds in the discussion or the pull request.
 - Several people can work on one card. We compare their solutions with the same measure.
-- We read a solution before we run it. A bot may use its four arguments and nothing else: no files, no network, no clock, no state of the process. A solution that looks elsewhere is not accepted.
+- We read a solution before we run it. A bot may use its four arguments and nothing else: no files, no network, no clock, and nothing kept from one call to the next that can change an answer. A cache of what follows from the rules alone is fine; the bot of this repository keeps one. A solution that looks elsewhere is not accepted.
 - We do not promise a time of answer.
 
 Questions about a card are welcome in the discussions.
