@@ -8,6 +8,8 @@ You do not have to answer a whole question. A page number, a memory of how your 
 
 ## 1. Two books we are looking for
 
+**Note of 2 December 2026.** We have now read the first of the two, in the Oxford copy. What it settles will be in the next revision of the rules; until then the paragraph below stands as it was written. The almanac for 1831 is still wanted.
+
 **Carlo O..., «Regole inalterabili per tutti i giuochi di tarocco detti di commercio».** Torino: Stamperia Reale, 1830, in-16, 40 pages. The record is in A. Lensi, *Bibliografia italiana di giuochi di carte*, Firenze, 1892, no. 155: «Contiene le regole di varii giuochi di tarocco». We have not read it. Michael Dummett describes it as a collection of laws that takes the games as known (*The Game of Tarot*, 1980, p. 258); his account of it (pp. 258-270) is how we know its rules. One copy is known to us: Oxford, Bodleian Library, shelfmark Jessel f.937. Twelve of our fifteen open questions name this book as the document that could close them.
 
 **«Almanacco per l'anno 1831 contenente le regole inalterabili per tutti i giuochi di tarocco detti di commercio».** Torino: Gaetano Balbino, 40 pages. We know it from one line in a list of Franco Pratesi («Documents on Playing Cards in Piedmont», 1994); the line names no library.
