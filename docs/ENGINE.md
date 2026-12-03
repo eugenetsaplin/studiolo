@@ -5,7 +5,8 @@ The engine plays the card games of the Turin rulebook of 1787 by the rule files 
 ## What you need
 
 - Node 24 (`node --version`). Nothing else: there is no `npm install` step.
-- `npm test` runs the tests of the core, the bots and the tools. `npm run check:pure` runs in a few seconds and checks that `core/` and `bots/` use no files, no clock and no `Math.random`, and name no game.
+- A copy of this repository. Every command and every piece of code on this page runs from its root.
+- No tests before you start. They have a section of their own below, [The tests](#the-tests): the whole set takes about ten minutes.
 
 ## How the core reads a game file
 
@@ -32,6 +33,14 @@ while (!hand.isOver()) {
 console.log(hand.result().outcome, hand.checksum());
 ```
 
+Save the two pieces of code, one after the other, as one file in the root of the repository (the paths `./core/index.js` and `rulesets/` start there), for example `first.mjs`, and run `node first.mjs`. It prints:
+
+```
+none d725f8c4c122cde1
+```
+
+`none` is the right outcome here, not a failure. In this hand the action at the head of the list is never the claim of fuora, so nobody claims, the stock runs out and the hand has no winner (`hand.result().reason` is `stock_empty`). In the command `play` below the bots choose their actions, and the hand has a winner.
+
 - `newHand(game, {seed, dealer})` shuffles, cuts and deals by the file. The seed is a string.
 - `hand.toAct()` lists the seats that must act (one seat, or several while the table votes).
 - `hand.legal(seat)` lists every legal action of that seat. It is empty when the seat is not to act.
@@ -47,7 +56,7 @@ A bot gets `{game, view, level, seed}` and answers one entry of `view.legal`. Th
 
 ## Three commands
 
-Each command prints the same numbers every time, except the times in `ms/hand` and `s`.
+Each command prints the same numbers every time, except the times in `ms/hand` and `s`. Two of the commands write a report and print where. `<WORK>` in the outputs below stands for that folder: the one named by `STUDIOLO_WORK`, or `out/` in the repository.
 
 **Play one hand.** Here the seat 0 plays at level `normal`, the seat 1 at level `easy`. The output goes on for every move; the start and the end are shown.
 
@@ -96,7 +105,12 @@ sedici_2:2 normal vs easy hands 20 share 0.500 [0.299..0.701] fair 0.500 margin 
 written <WORK>/botlab/normal_vs_easy.json 2 s
 ```
 
-With 20 hands the interval is wide: a share of 0.500 here has an interval from 0.299 to 0.701. Reports go to the folder named by `STUDIOLO_WORK`, or to `out/` in the repository.
+With 20 hands the interval is wide: a share of 0.500 here has an interval from 0.299 to 0.701.
+
+## The tests
+
+- `npm run check:pure` takes about a second. It checks that `core/` and `bots/` use no files, no clock and no `Math.random`, and name no game.
+- `npm test` runs the tests of the core, the bots and the tools. It takes about ten minutes: nine on a six-core desktop, eleven on our machine. Nothing on this page needs it. Run it when you want to know that your copy is whole.
 
 ## Where the determinism is
 

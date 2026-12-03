@@ -2,10 +2,10 @@
   "revision": 14,
   "tag": "rules-r14",
   "rules_tag": "rules-r14",
-  "ref": "open-r14.3",
-  "ref_commit": "3beecd80b8cfcd1c4021c16398f1ab28dddf31bf",
-  "commit": "3beecd80b8cfcd1c4021c16398f1ab28dddf31bf",
-  "commit_date": "2026-11-28T14:08:43+01:00",
+  "ref": "open-r14.4",
+  "ref_commit": "cea1c122df169d158a54b456e0056fa346e05ab3",
+  "commit": "cea1c122df169d158a54b456e0056fa346e05ab3",
+  "commit_date": "2026-12-03T19:59:35+01:00",
   "tool": "export-open 2",
   "layers": [
     "rules",
@@ -251,8 +251,8 @@
     },
     {
       "path": "docs/ENGINE.md",
-      "sha256": "7fb8395dcbe9870330000e1deef96b6d58a3f055483401e5729c0a14b4ffbe27",
-      "bytes": 7538
+      "sha256": "5cedd85b031c081a1a934de9b48ace843bdf47b44c23b88fb2789fc4ba393e19",
+      "bytes": 8602
     },
     {
       "path": "docs/FORMAT_OPEN_POINTS.md",
