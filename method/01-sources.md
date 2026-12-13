@@ -13,7 +13,7 @@ The rule of the journal is short: the book of 1787 decides for its own games. Ot
 - **Torino [1846], part I.** L. B., *Il giuocatore di tarocchi al tavoliere*, part I (*Grammatica del giuocatore*), Torino, Serra, [1846]. The brackets around the year are as the game files write it.
 - **Prammatica [1846].** L. B., *Prammatica ossia regole indispensabili per gli amatori di simile passatempo*, part II of the same book.
 - **Dummett 1980.** Michael Dummett, *The Game of Tarot*, London: Duckworth, 1980, chapter XIII, «Tarocco in Piedmont and Lombardy», pp. 258-279.
-- **The rules of 1830.** *Regole inalterabili per tutti i giuochi di Tarocco detti di commercio*, Torino, 1830. Cited as «RI» or «the rules of 1830». A copy is in Oxford (Jessel f.937); we do not hold it. We know it through Dummett 1980.
+- **The rules of 1830.** *Regole inalterabili per tutti i giuochi di Tarocco detti di commercio*, Torino, 1830. Cited as «RI» or «the rules of 1830». A copy is in Oxford (Jessel f.937). Until December 2026 we knew it only through Dummett 1980, and the game files of revision 14 still cite it that way. We read the Oxford copy on 2 December 2026; what it changes comes with the next revision.
 - **Other books.** Single leaves also cite Nice 1930, Piedicavallo 2008, the rules of Annecy as published by Depaulis (1984), and Dummett and McLeod, 2004.
 
 The book of 1787 names Venticinque for three (p. 8) and does not describe it. Most of its rules in our file come from the book of 1846 (see the third case below). That book also prints, on p. 36, the duty to play a trump when you cannot follow suit, for Partita and the games after it.
@@ -30,7 +30,7 @@ The book of 1787 names Venticinque for three (p. 8) and does not describe it. Mo
 Each game file has a table of sources. Each entry has a field `held`.
 
 - **Held** (`true`): for example Torino [1846], part I; Prammatica [1846]; Dummett 1980.
-- **Not held** (`false`): the rules of 1830. A rule taken from them is cited as «after RI» or «after the rules of 1830», and the page is Dummett's.
+- **Not held** (`false`): the rules of 1830. A rule taken from them is cited as «after RI» or «after the rules of 1830», and the page is Dummett's. So the files of revision 14 say; since 2 December 2026 we have read the book itself, and the field changes with the next revision.
 
 Held is not the same as whole. Our scan of Dummett's chapter is partial: printed page 268 is missing from it. That page was read separately on 27 November 2026; what it says stands in the list of open questions, at questions 8 and 17.
 

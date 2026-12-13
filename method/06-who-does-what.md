@@ -32,7 +32,7 @@ A machine can read a page fluently and still get it wrong, as rule 38 shows. The
 
 - Checked by program: that a file is well formed, that no rule changed without an entry, that a hand can be replayed from its log, that the cards are never lost.
 - Not checked by program: that a reading of a page is right. In the review of the literature for revision 2, every claim we used was checked against the scans.
-- A source we do not hold, the rules of 1830, we know through Dummett 1980, and the leaf says so.
+- A source we did not hold when a rule was written, the rules of 1830, is cited through Dummett 1980, and the leaf says so. We read the book itself in December 2026; the leaves change with the next revision.
 - A passage we could read in part was not marked [D]. In Partita for four the leaf became [D] when the same passage was found whole in Torino [1846], part I, p. 35.
 
 ## How the page numbers let you check us
