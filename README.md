@@ -164,6 +164,10 @@ Petri Games is a small studio. Reading the scans, writing the rule files, buildi
 - **Studiolo, the site**: play in the browser, with friends by a link or against bots. Every game of the book can be played: 21 game files, 28 tables by the number of players. <https://studiolo.petrigames.com/?from=github>
 - **TRIONFI** on Steam: our card game played with the Cary-Yale Visconti deck. <https://store.steampowered.com/app/5504420/?utm_source=github&utm_campaign=studiolo>
 
+## Thanks
+
+- Mikhail Romanov ([@UBTdev](https://github.com/UBTdev)) followed the engine page on a clean copy with a stopwatch and named the three places where it stopped a reader ([#9](https://github.com/eugenetsaplin/studiolo/issues/9)). The page was changed after his report.
+
 ## Licence and citation
 
 This repository has two licences, one for code and one for texts.
