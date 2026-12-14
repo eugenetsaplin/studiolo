@@ -1,8 +1,8 @@
 # Twenty-five cards (Venticinque)
 
-2 players. In the book of 1787: pp. 53-56. Status: playable, with decisions of ours where the book is silent. Rules revision 14.
+2 players. In the book of 1787: pp. 53-56. Status: playable, with decisions of ours where the book is silent. Rules revision 15.
 
-Venticinque is a family of Piedmontese games (Dummett 1980: for three players p. 260, for two players p. 261); this file is the game for two as the Turin rulebook «Primi elementi e regole del giuoco de' tarocchi» (Torino, Soffietti, 1787, «Del giuoco di venticinque carte in due persone», pp. 53-56) gives it, read on its scan, on the 78-card deck: 25 cards to the dealer's opponent, 28 to the dealer who discards 3 (p. 53), the other 25 cards out of play, covered on the table (p. 57), 25 tricks, the cards counted in pairs (p. 52). The rules are the book's: the trionfi rank by their printed numbers with the Angel XX above the World XXI (pp. 9-10, 13), the Angel is the honour that may not be discarded (pp. 14, 34, 54), the Fool is never taken and its owner gives one plain card at the end of the hand (pp. 50, 52, 54), the discard counts for the dealer (p. 55), the hand is won by more points (p. 54) and has no dry premium, the premiums are agreed before the deal (pp. 21, 55, 99). Ours, where the book is silent: the Fool may be led, the engine chooses the card the Fool's owner gives, and the match of four hands around the hand. Marks: [D] documented, [R] our reading, [S] sources silent.
+Venticinque is a family of Piedmontese games (Dummett 1980: for three players p. 260, for two players p. 261); this file is the game for two as the Turin rulebook «Primi elementi e regole del giuoco de' tarocchi» (Torino, Soffietti, 1787, «Del giuoco di venticinque carte in due persone», pp. 53-56) gives it, read on its scan, on the 78-card deck: 25 cards to the dealer's opponent, 28 to the dealer who discards 3 (p. 53), the other 25 cards out of play, covered on the table (p. 57), 25 tricks, the cards counted in pairs (p. 52). The rules are the book's: the trionfi rank by their printed numbers with the Angel XX above the World XXI (pp. 9-10, 13), the Angel is the honour that may not be discarded (pp. 14, 34, 54), the Fool is never taken and its owner gives one plain card at the end of the hand (pp. 50, 52, 54), the dealer's discard counts for nobody, 50 cards in the count (our reading of pp. 51-56 since revision 15; the other reading, 53 cards, stands in discard.counts_for), the hand is won by more points (p. 54) and has no dry premium, the premiums are agreed before the deal (pp. 21, 55, 99). Ours, where the book is silent: the Fool may be led, the engine chooses the card the Fool's owner gives, and the match of four hands around the hand. Marks: [D] documented, [R] our reading, [S] sources silent.
 
 ## How to read the marks
 
@@ -49,7 +49,7 @@ This step: *Documented: from the book, p. 53.*
 - Cards put away: 3. *Documented: from the book, pp. 53-54.* <!-- rule: hand.discard.count -->
 - The discard is announced with «ho scartato» and is final. *Documented: from the book, p. 54.* <!-- rule: hand.discard.announce -->
 - Honours may not be put away. *Documented: from the book, p. 54.* <!-- rule: hand.discard.discard_honours_barred -->
-- The discard counts for the player who put it away. *Our reading: book, p. 55.* Other reading: The discard counts for nobody. Question 32 of the list: could be settled by a document in which the rule is printed or a mathematical analysis (whether the dealer's discard is in the count (53 cards or 50)); see [the open questions](../rulesets/OPEN_QUESTIONS.md). <!-- rule: hand.discard.counts_for -->
+- The discard counts for nobody. *Our reading: book, pp. 51-56.* Other reading: The discard counts for the player who put it away. Question 32 of the list: could be settled by a document in which the rule is printed or a mathematical analysis (whether the dealer's discard is in the count (53 cards or 50)); see [the open questions](../rulesets/OPEN_QUESTIONS.md). <!-- rule: hand.discard.counts_for -->
 
 ### The tricks
 
@@ -71,7 +71,7 @@ This step: *Documented: from the book, p. 53.*
 ### The result of a hand
 
 - More points wins the hand. *Documented: from the book, p. 54.* <!-- rule: hand.result.winner -->
-- If the points are equal, nobody gains game points. *Partly printed (p. 54), partly our reading.* <!-- rule: hand.result.tie -->
+- If the points are equal, nobody gains game points. *Documented: from the book, p. 54.* <!-- rule: hand.result.tie -->
 - The winner of a hand gains one game point. *Our reading: book, p. 54.* <!-- rule: hand.result.game_points -->
 
 ### The match
@@ -96,4 +96,4 @@ This step: *Documented: from the book, p. 53.*
 | Torino 1787 | Primi elementi e regole del giuoco de' tarocchi, Torino, Soffietti, 1787 | held |
 | Dummett (1980) | M. Dummett, The Game of Tarot, London, Duckworth, 1980; chapter XIII, pp. 258-279 | held |
 
-Generated from `rulesets/venticinque.json`, rules revision 14. Do not edit: change the game file.
+Generated from `rulesets/venticinque.json`, rules revision 15. Do not edit: change the game file.

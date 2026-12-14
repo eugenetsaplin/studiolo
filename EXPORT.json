@@ -1,11 +1,11 @@
 {
-  "revision": 14,
-  "tag": "rules-r14",
-  "rules_tag": "rules-r14",
-  "ref": "open-r14.4",
-  "ref_commit": "cea1c122df169d158a54b456e0056fa346e05ab3",
-  "commit": "cea1c122df169d158a54b456e0056fa346e05ab3",
-  "commit_date": "2026-12-03T19:59:35+01:00",
+  "revision": 15,
+  "tag": "rules-r15",
+  "rules_tag": "rules-r15",
+  "ref": "open-r15.1",
+  "ref_commit": "7d6a566a1166726648770f36b32d553b0c644500",
+  "commit": "7d6a566a1166726648770f36b32d553b0c644500",
+  "commit_date": "2026-12-14T18:13:43+01:00",
   "tool": "export-open 2",
   "layers": [
     "rules",
@@ -13,7 +13,7 @@
   ],
   "node": "24.18.0",
   "tests": {
-    "passed": 1159,
+    "passed": 1171,
     "failed": 0,
     "skipped": 59
   },
@@ -256,13 +256,13 @@
     },
     {
       "path": "docs/FORMAT_OPEN_POINTS.md",
-      "sha256": "4cf0af533838603f15d8d3faa801725ab4a3adc809925ec1504a5b5ef0e18123",
-      "bytes": 36757
+      "sha256": "3ef50643201ec334d94837c5a62d843db9ebe93ee3d4ca6848c73313fdc9e79e",
+      "bytes": 37279
     },
     {
       "path": "docs/GAME_FILE_FORMAT.md",
-      "sha256": "e6fd04d45b4d25ad4b0638c07b3927cbe66c1d6fc4ca5115d1bcad97c13ca557",
-      "bytes": 95500
+      "sha256": "6f29241fc748a6e4f250ba281d7d10da31a253ffe5d54033740517689bc8a6b1",
+      "bytes": 95796
     },
     {
       "path": "examples/01-sedici-for-two.md",
@@ -296,8 +296,8 @@
     },
     {
       "path": "problems/001-stronger-opponent/TASK.md",
-      "sha256": "4e38a8c3f050b957f0e82a58758dc92a569733e9f27b62b25d31e95de01448c6",
-      "bytes": 7965
+      "sha256": "6f5c6858cd53b4c6664d013705790dbc19e867da61c5ef13fa54b835c46b0303",
+      "bytes": 8137
     },
     {
       "path": "problems/002-bidding-at-permesso/TASK.md",
@@ -311,8 +311,8 @@
     },
     {
       "path": "problems/README.md",
-      "sha256": "fb3469200dcbf5f00fc8770b7fb4086844c837a41305b20bd8e1d6d810afaf36",
-      "bytes": 3785
+      "sha256": "d099a01326e7e75264c8ef186b7f0bf2f4c40cb2460ccf4a1f988e3ec74b2595",
+      "bytes": 3828
     },
     {
       "path": "rules/README.md",
@@ -321,28 +321,28 @@
     },
     {
       "path": "rules/bagattultimo.md",
-      "sha256": "a2a021984f2890db4f2517360b722cdc4c1e4d43548c8e390d4e9164b8b51cae",
-      "bytes": 15603
+      "sha256": "a1d6f0e129f8bd6f0101e8d38c59c7e5ad6e4d66d9069ee4d25bd560ebfe93c1",
+      "bytes": 16854
     },
     {
       "path": "rules/baronetti.md",
-      "sha256": "29325bcf0dad3f4f1571b2bf6948a49b895fd22340ff8bbf3c6154a27657ad78",
+      "sha256": "03b6b1a29d731c595df94af3fff8873b02fdfb17a2c183ce33babb755971f831",
       "bytes": 11453
     },
     {
       "path": "rules/chiamare_il_re.md",
-      "sha256": "017addf1a61a97590080dd1af6ebdf4cb99caa0e4bcc3f8d0de9b1ec2a5cca81",
-      "bytes": 19343
+      "sha256": "2caae79e74cf7d669241b84779bec6cde633f2a2b662a476ca87b4b0cbbc18e5",
+      "bytes": 20266
     },
     {
       "path": "rules/consiglio.md",
-      "sha256": "53226f91e51a42918b1492ab1016a4ba84e9209d09034fb2025a2bab9081318a",
-      "bytes": 18003
+      "sha256": "28523da1e1ee0a4cd57c0170671d8f0ec8208d2bf990124c4e2a2eccd94bb7ea",
+      "bytes": 19181
     },
     {
       "path": "rules/dottore.md",
-      "sha256": "1969d1add7c2164b149ad6bec17ccbaa98395265d426b244100b8af6b6a2caad",
-      "bytes": 10837
+      "sha256": "2daa5e71858c8439570dd65b33c13c4026ea0fca708a202d1a3921ad58d86ebc",
+      "bytes": 11311
     },
     {
       "path": "rules/meno.md",
@@ -351,12 +351,12 @@
     },
     {
       "path": "rules/mitigati_2.md",
-      "sha256": "08c487926c833a994524784e95f74d8ae9c8a30ee77fbbd62200c17835908b8f",
-      "bytes": 14798
+      "sha256": "489b183ef53e449b938ce02d489ccea426d782cc07ac6124294eecd3be8b6b94",
+      "bytes": 15616
     },
     {
       "path": "rules/morto.md",
-      "sha256": "2c80f63b15df5b161726efb04ce446036e6e24de06b93be8770f9a7688ff80dc",
+      "sha256": "18e068858f9e262e02b62bba6b8271928b3c9b0480ccac7b88cf563811d6f951",
       "bytes": 11666
     },
     {
@@ -366,33 +366,33 @@
     },
     {
       "path": "rules/partita_4.md",
-      "sha256": "f8aadc4732cfaaf8cd2fa9488f889bd3cfa08d23dad40f0c556699be54e26fc4",
-      "bytes": 15477
+      "sha256": "54fe0dbd3098d7bf51df4911315078a61a3e83544d02823bebc33812171d8028",
+      "bytes": 15628
     },
     {
       "path": "rules/permesso_3.md",
-      "sha256": "6cbcd8148a863544c3e5eb0bcb233c8f9b154b072d61734cab330984fb808324",
-      "bytes": 20622
+      "sha256": "9157a67c4ed8da5735e5dc9ac55c17d1dbf31071aa6509dd9f6211f9be89fc3b",
+      "bytes": 21173
     },
     {
       "path": "rules/permesso_4.md",
-      "sha256": "c5ba01bbf48f93fefcd93118547785e97800877787af594b06965fa591c7a5f2",
-      "bytes": 21921
+      "sha256": "6b58a8c0074527c4e4130d76d5cbdff2b35a82b06d11c5de7b231d72661a328e",
+      "bytes": 22472
     },
     {
       "path": "rules/permesso_5.md",
-      "sha256": "09358de118c6dd4ba013af54c012825d79b31f0a40c236a7e905fbb4a9eb9fbe",
-      "bytes": 21966
+      "sha256": "b3df5851cc19286c6bc05a25700edc905a03b683ccc4288514fe95bdc51907ec",
+      "bytes": 22517
     },
     {
       "path": "rules/permesso_6.md",
-      "sha256": "bbba4edcfa6c1d7c6a8cfec6f6f8b682b2f0a4bab54d2398f0a24142c3ec1a0b",
-      "bytes": 22173
+      "sha256": "c0fe3d3eddf2bb206a337f7c43a3d7bee2b7368ad011f956523456c027e04e98",
+      "bytes": 22375
     },
     {
       "path": "rules/permesso_7.md",
-      "sha256": "eb1351c2efb5d28b3d9b9d6d7b939dbe9525acebb5c7740e6b149dc352171f3d",
-      "bytes": 25181
+      "sha256": "8e45bedc7f4c501e68e1cb1035190202e36a16d2dcd34b59c113c5d28b41757a",
+      "bytes": 25383
     },
     {
       "path": "rules/sedici_2.md",
@@ -416,48 +416,48 @@
     },
     {
       "path": "rules/venticinque.md",
-      "sha256": "3a8e3c2cb4b374977c79b14c315f0021ea2e7073f454e224b9d56a50505a89d6",
-      "bytes": 10279
+      "sha256": "e701273d1f7f49440de9486b1af8daaab3a37985d42e37a2cbe983938579c501",
+      "bytes": 10397
     },
     {
       "path": "rules/venticinque_3.md",
-      "sha256": "b8beb167e5314e1f126dcedfcedd9a855b87cf17021214631d63d3f2d3d5a270",
-      "bytes": 12759
+      "sha256": "62ca0e00a93e8cbd9df320f22fdec9260a490eead60aa4b4a4013e92b1805820",
+      "bytes": 13880
     },
     {
       "path": "rulesets/OPEN_QUESTIONS.md",
-      "sha256": "57b4e5b9994f24f81b9c771edfdeb68dcd66904e34b0dba496ab61849ff07d7e",
-      "bytes": 41126
+      "sha256": "2d6b9c636ddbf16b5f37ec87dc6cdf085f656d1ddad0318b00ffb74b253c4575",
+      "bytes": 48780
     },
     {
       "path": "rulesets/REVISIONS.md",
-      "sha256": "0f0fe4324782debbb0fcd839104f9fbdb6efd640ab7ab34e7974d9b9fb1768ae",
-      "bytes": 123998
+      "sha256": "971441c31a8288a4c9404631768b29f22aa7c81306e2a72407f8f285cd329fff",
+      "bytes": 139843
     },
     {
       "path": "rulesets/bagattultimo.json",
-      "sha256": "cc619763b7805535c49d1b451efb14ddd4a39185188d55269e2788bb04ffc2ea",
-      "bytes": 26729
+      "sha256": "41d895e34d4127d94852019265d5b42bf4df460e7967878326199ceebe7bf003",
+      "bytes": 29432
     },
     {
       "path": "rulesets/baronetti.json",
-      "sha256": "a32cc637473d76129ad8828a1e97ea7d3f6a7f37f6070776a026a859fd471fd1",
+      "sha256": "e1d6e37cd880b2de2fc85b2bd93d624352c650181861de784493eae76538e6b3",
       "bytes": 19039
     },
     {
       "path": "rulesets/chiamare_il_re.json",
-      "sha256": "8d1b569c001d124733d4dfb61b533c903f970235fa10e2d33bb3a6d6a679c447",
-      "bytes": 29993
+      "sha256": "062e627f6cf18ee700acb3352a38ddd66b1da4244a312d5a5e0d4e5524e08c66",
+      "bytes": 33500
     },
     {
       "path": "rulesets/consiglio.json",
-      "sha256": "1e41511bdfec62bab6a73170cf64889f25e072c7b3d071fa0afcebef3b77ebb9",
-      "bytes": 12497
+      "sha256": "408e81cbacb8579cc73cfb72f41c90d67f6a4b4ff32bcf32e799b13169060bf1",
+      "bytes": 13765
     },
     {
       "path": "rulesets/dottore.json",
-      "sha256": "e375e959545b3b5c0998d7a2375efeb928e27e9420ba194502fa35aae2cb5cc1",
-      "bytes": 16736
+      "sha256": "95a15ed8f97ab4a4ad61cacded5ad15d90df4543b2a55704102196b6686aa0c7",
+      "bytes": 18074
     },
     {
       "path": "rulesets/meno.json",
@@ -466,12 +466,12 @@
     },
     {
       "path": "rulesets/mitigati_2.json",
-      "sha256": "4307dc21ee6c60ceb8835f1511a9f94dadc968671d6acad151a53e913e645aba",
-      "bytes": 28809
+      "sha256": "bd3883acfab878e3091233442b840f51571810e2513f2ae983043c8f04519dab",
+      "bytes": 31264
     },
     {
       "path": "rulesets/morto.json",
-      "sha256": "683a199ad6166078b51ec862e3b6f1d3dc415b52b4ff9835d1e1c1c3d271e3f4",
+      "sha256": "6e78ff5076669a1f8191133ab76cd35ea76f80fd363c172e1091ee6de602d45f",
       "bytes": 21247
     },
     {
@@ -481,33 +481,33 @@
     },
     {
       "path": "rulesets/partita_4.json",
-      "sha256": "fa0b82c3fd63db7307c06ddd298b99e8adcfb4c954b34d0654060c1e2e0499b7",
-      "bytes": 27885
+      "sha256": "15eacaefb552d64d64502c6e272399ea89769ae8e2dedae12ad961559e96362a",
+      "bytes": 29761
     },
     {
       "path": "rulesets/permesso_3.json",
-      "sha256": "90b4bbf93b9cd84f013ba70b946e535bf320f8b284088cb75dd1b5cd639af219",
-      "bytes": 35330
+      "sha256": "809f6142e07e990cfa02937aceee083b8221d982bbf10030b5abab0be406bbee",
+      "bytes": 38335
     },
     {
       "path": "rulesets/permesso_4.json",
-      "sha256": "ede59184d36bb26d612ee0ae7978214c6763cc4c2ad00340d5840b90509eec45",
-      "bytes": 8721
+      "sha256": "84a6008c52977912a1dc12d8a6dca6f317fab2ce6db93bacc81ab248b3bf650f",
+      "bytes": 9070
     },
     {
       "path": "rulesets/permesso_5.json",
-      "sha256": "dfa34a53eefaff6e8d59319d06ea73ec6f7596ae045bdadc5b81b00498543afe",
-      "bytes": 8782
+      "sha256": "af6179d4a5d160e0049b7b22930cf146f04d347a284dd4b8f73e9612aafab664",
+      "bytes": 9131
     },
     {
       "path": "rulesets/permesso_6.json",
-      "sha256": "350aeb73b152533f5a421a78e4ed400c16037cb6ac4bd88aa6db0d823311874d",
-      "bytes": 16667
+      "sha256": "7605cf711e21c9085239d5c6abd66bd852a6d929e097e8b773867e5cf94d10dd",
+      "bytes": 16811
     },
     {
       "path": "rulesets/permesso_7.json",
-      "sha256": "50bc8f84ffd9d9ddb9760c72219c64c668b7000b9c3b973f9ebd570b00240bf9",
-      "bytes": 15046
+      "sha256": "bf2d553a48196a5b53431648ac92f05603dd52712bf8b01f3c911ff0bfeabb6a",
+      "bytes": 15404
     },
     {
       "path": "rulesets/schema/game.schema.json",
@@ -541,13 +541,13 @@
     },
     {
       "path": "rulesets/venticinque.json",
-      "sha256": "047fb6e19c041d6419c4ddaf48c180a007736c5b6b0c7b71b4d54cb6f51130cb",
-      "bytes": 20397
+      "sha256": "1e7a9a22c2c3131e47d3fc527c7f454ee092f745807aff337e389623c5e0fdbf",
+      "bytes": 21955
     },
     {
       "path": "rulesets/venticinque_3.json",
-      "sha256": "deda1324cd80045818f6a48957817dfb54644285cd71018d543890a7aa778910",
-      "bytes": 22857
+      "sha256": "e2ea26133bb7c3728c7f6eb6fbaa7ed42b5ebe8ae93c72130db49e4b750e0c3a",
+      "bytes": 27430
     },
     {
       "path": "test/botlab/botlab.test.mjs",
@@ -746,8 +746,8 @@
     },
     {
       "path": "test/check-core/count.test.js",
-      "sha256": "3f823631bc87001fc47b2aad1721dfd0bf4e94a4ea0fc236f395d9630f3fc1e6",
-      "bytes": 9793
+      "sha256": "86017447a920ce2408a9a39348fb80069971c3954084f84ed650179c9dc18290",
+      "bytes": 11842
     },
     {
       "path": "test/check-core/deal.test.js",
@@ -811,8 +811,8 @@
     },
     {
       "path": "test/check-core/venticinque-nobody.test.js",
-      "sha256": "2e89c814cc11fcdff703aba0a157d3b1de11d8dbd9853b7460bb4a3f3b38ceb3",
-      "bytes": 2280
+      "sha256": "cda6ae63401da04a8e82922b6fd6f8be99996794ea279493db4f904dcf2282b6",
+      "bytes": 2405
     },
     {
       "path": "test/check-core/vola.test.js",
@@ -856,8 +856,8 @@
     },
     {
       "path": "test/core/call-king.test.js",
-      "sha256": "94a03f166236ef003bb7840a0b8912ab200ed52d5f63611b1b7238a516c91af2",
-      "bytes": 6729
+      "sha256": "0920c45c0b9e5878f8dc309896bc9da13d14e941afa9fd3ea0c4837c8b143538",
+      "bytes": 8269
     },
     {
       "path": "test/core/contract-helpers.js",
@@ -886,8 +886,8 @@
     },
     {
       "path": "test/core/exchange.test.js",
-      "sha256": "3988aee978208acb70d2d4a825ea74f4c35fb8bac44ebca7efcb9e9426d20981",
-      "bytes": 7918
+      "sha256": "ae30157bbc263c27d5667e1e55a4f04fefbd19a35ecf2bb6114135f11395068f",
+      "bytes": 9650
     },
     {
       "path": "test/core/fixes.test.js",
@@ -901,8 +901,8 @@
     },
     {
       "path": "test/core/fool.test.js",
-      "sha256": "254087d2151a85f94b60a039f72fa23bf21b58e7a87a595835b52fb68dabbe18",
-      "bytes": 7484
+      "sha256": "b5a0e224ed4f8498adaea0308ab30fd191a1bcfe1d53cfb01a550446f71df25f",
+      "bytes": 8334
     },
     {
       "path": "test/core/fuora.test.js",
@@ -916,8 +916,8 @@
     },
     {
       "path": "test/core/match.test.js",
-      "sha256": "5c821ea6c08764ba438a3c24ee63f88cdd3da5f78c99123187ad45d2c9e1bf32",
-      "bytes": 14601
+      "sha256": "4d407f6296e26f7329cda634a9003029041c6f16ae453a2e6c15818941f3bc66",
+      "bytes": 15669
     },
     {
       "path": "test/core/money.test.js",
@@ -1021,8 +1021,8 @@
     },
     {
       "path": "test/core/support.test.js",
-      "sha256": "c709937abaefd5e91b60d42d87bc6123228d8321633e2e324ed0ab63d164e3b2",
-      "bytes": 12240
+      "sha256": "5010b66621545a5c1a3153330190b96e9e42b8014eeb1a18eebf1240be6782c0",
+      "bytes": 12991
     },
     {
       "path": "test/core/two-deals.test.js",

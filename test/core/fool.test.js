@@ -123,9 +123,13 @@ test('fool_no_tricks: give_none gives nothing, give_fool gives the Fool itself',
 	assert.ok(b.s.won[1].includes('T0') && !b.s.won[0].includes('T0'));
 });
 
-test('dealer_forfeit: false the discard is the dealer\'s, true a dealer without a trick gives it to the last winner', () => {
-	const no = dealerLoses(load('venticinque', 2));
-	const yes = dealerLoses(loadPatched('venticinque', 2, (f) => { f.hand.phases.find((p) => p.id === 'count').settings.dealer_forfeit.value = true; }));
+// revision 15: the main reading of Venticinque for two is counts_for nobody (dealer_forfeit is not read); the alt discarder counts the discard for the dealer
+const DISCARDER = { alts: ['hand.phases[discard].settings.counts_for'] };
+const forfeit = (v) => (f) => { f.hand.phases.find((p) => p.id === 'count').settings.dealer_forfeit.value = v; };
+
+test('with the alt discarder, dealer_forfeit: false the discard is the dealer\'s, true a dealer without a trick gives it to the last winner', () => {
+	const no = dealerLoses(load('venticinque', 2, DISCARDER));
+	const yes = dealerLoses(loadPatched('venticinque', 2, forfeit(true), DISCARDER));
 	const d = no.result().breakdown[0].discard;
 	assert.ok(d > 0);
 	assert.equal(no.result().breakdown[1].discard, 0);
@@ -134,13 +138,25 @@ test('dealer_forfeit: false the discard is the dealer\'s, true a dealer without 
 	assert.equal(yes.result().points[1], no.result().points[1] + d);
 	assert.equal(yes.result().points[0], no.result().points[0] - d);
 	// a dealer who won a trick keeps it even with dealer_forfeit true
-	const game = loadPatched('venticinque', 2, (f) => { f.hand.phases.find((p) => p.id === 'count').settings.dealer_forfeit.value = true; });
+	const game = loadPatched('venticinque', 2, forfeit(true), DISCARDER);
 	let kept = 0;
 	for (let i = 0; i < 50; i++) {
 		const h = playRandom(game, 'df' + i, 0, null);
 		if (h.s.tricks.some((t) => t.winner === 0)) { assert.ok(h.result().breakdown[0].discard > 0); kept++; }
 	}
 	assert.ok(kept > 40);
+});
+
+test('main reading (counts_for nobody): the discard is in nobody\'s count whatever dealer_forfeit says', () => {
+	const no = dealerLoses(load('venticinque', 2));
+	const yes = dealerLoses(loadPatched('venticinque', 2, forfeit(true)));
+	for (const h of [no, yes]) {
+		assert.equal(h.result().breakdown[0].discard, 0);
+		assert.equal(h.result().breakdown[1].discard, 0);
+	}
+	assert.deepEqual(yes.result().points, no.result().points);
+	// the discard of the same hand does count for the dealer under the alt
+	assert.ok(dealerLoses(load('venticinque', 2, DISCARDER)).result().breakdown[0].discard > 0);
 });
 
 test('the Fool is never taken, in the last trick too: its owner has it among his won cards', () => {

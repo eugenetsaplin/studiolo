@@ -1,6 +1,6 @@
 # Permesso for seven (Permesso)
 
-7 players. In the book of 1787: p. 77. Status: playable, with decisions of ours where the book is silent. Rules revision 14.
+7 players. In the book of 1787: p. 77. Status: playable, with decisions of ours where the book is silent. Rules revision 15.
 
 This game is written as [Permesso for six](permesso_6.md) with differences.
 
@@ -105,7 +105,7 @@ This step: *Documented: from the book, pp. 60-61.*
 - If nobody else holds the wanted card, it is taken from the discard. *Sources silent, our decision, after Dummett (1980), p. 266.* Same as in [Permesso for six](permesso_6.md). <!-- rule: hand.exchange.card_not_held -->
 - The laid cards go to the holders unseen, drawn by lot. *Our reading: book, p. 61.* Other reading: Who gets which laid card: the declarer assigns them. Question 27 of the list: could be settled by a document in which the rule is printed or a trial with live players (who takes which of the laid cards in the exchange); see [the open questions](../rulesets/OPEN_QUESTIONS.md). Same as in [Permesso for six](permesso_6.md). <!-- rule: hand.exchange.give -->
 - Honours may not be laid down. *Our reading: book, pp. 34-35.* Other reading: Any card may be laid down. Question 31 of the list: could be settled by a document in which the rule is printed or the opinion of an expert (which cards may be laid down in the exchange); see [the open questions](../rulesets/OPEN_QUESTIONS.md). Same as in [Permesso for six](permesso_6.md). <!-- rule: hand.exchange.discard_honours_barred -->
-- Some cards are still allowed to be laid down (for example the Fool). *Our reading: book, pp. 34-35.* Same as in [Permesso for six](permesso_6.md). <!-- rule: hand.exchange.allowed_exceptions -->
+- Some cards are still allowed to be laid down (for example the Fool). *Our reading: book, pp. 34-35.* Other reading: There are no exceptions to the ban. Same as in [Permesso for six](permesso_6.md). <!-- rule: hand.exchange.allowed_exceptions -->
 
 ### The tricks (for the bids: three cards, two cards, one card, sans prendre)
 
@@ -192,7 +192,8 @@ This step: *Documented: from the book, pp. 60-61.*
 |---|---|---|
 | Torino 1787 | Primi elementi e regole del giuoco de' tarocchi, Torino, Soffietti, 1787 | held |
 | Dummett (1980) | Michael Dummett, The Game of Tarot, London: Duckworth, 1980, chapter XIII «Tarocco in Piedmont and Lombardy», pp. 258-279 | held |
+| Regole inalterabili (1830) | Carlo O., Regole inalterabili per tutti i giuochi di tarocco detti di commercio, Torino, Stamperia Reale, 1830 | held |
 | Torino [1846], part I | L. B., Il giuocatore di tarocchi al tavoliere, part I (Grammatica del giuocatore), Torino, Serra, [1846] | held |
 | Prammatica [1846] | L. B., Prammatica del giuocatore di tarocchi ossia regole indispensabili per gli amatori di simile passatempo, Torino, Serra, [1846] | held |
 
-Generated from `rulesets/permesso_7.json`, rules revision 14. Do not edit: change the game file.
+Generated from `rulesets/permesso_7.json`, rules revision 15. Do not edit: change the game file.

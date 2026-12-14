@@ -265,10 +265,26 @@ test('a tie: equal points give no winner and no game point', () => {
 	assert.equal(r.outcome, 'none');
 	assert.deepEqual(r.winners, []);
 	assert.equal(Object.values(r.gamePoints).reduce((a, b) => a + b, 0), 0);
-	// the dry hand: one_or_two_dry
-	const dry = loadPatched('venticinque', 2, (f) => { const r2 = f.hand.phases.find((p) => p.id === 'result').settings; r2.game_points.value = 'one_or_two_dry'; r2.shut_num.value = 100; r2.shut_den.value = 1; });
+	// the dry hand: one_or_two_dry; it needs a winner, so the alt discarder (53 cards, an odd number of half points, never a tie) is on
+	const dry = loadPatched('venticinque', 2, (f) => { const r2 = f.hand.phases.find((p) => p.id === 'result').settings; r2.game_points.value = 'one_or_two_dry'; r2.shut_num.value = 100; r2.shut_den.value = 1; }, { alts: ['hand.phases[discard].settings.counts_for'] });
 	const d = playRandom(dry, 'dry', 0, null).result();
 	assert.equal(Math.max(...Object.values(d.gamePoints)), 2);
+	// revision 15: the main reading (the discard counts for nobody, 50 cards) can tie: equal points, no winner, no game point, no payment
+	const main = load('venticinque', 2);
+	let tied = 0;
+	for (let i = 0; i < 300 && !tied; i++) {
+		const r = playRandom(main, 'tie' + i, i % 2, null).result();
+		if (r.outcome !== 'tie') { assert.equal(r.winners.length, 1); continue; }
+		tied++;
+		assert.equal(r.points[0], r.points[1]);
+		assert.deepEqual(r.winners, []);
+		assert.equal(Object.values(r.gamePoints).reduce((a, b) => a + b, 0), 0);
+		assert.deepEqual(r.payments, []);
+	}
+	assert.equal(tied, 1, 'a tied hand turns up among 300 random hands of the main reading');
+	// and with the alt discarder it never ties
+	const alt = load('venticinque', 2, { alts: ['hand.phases[discard].settings.counts_for'] });
+	for (let i = 0; i < 60; i++) assert.equal(playRandom(alt, 'nt' + i, i % 2, null).result().winners.length, 1);
 });
 
 test('the random robot: uniform over the actions, the a_monte proposal with probability 0.05', () => {

@@ -5,7 +5,7 @@
 	"family": "permesso",
 	"status": "playable_with_decisions",
 	"about": "Sestilio, Permesso for six (Torino 1787, «Del giuoco di Permesso in sei persone, o sia Sestilio», pp. 76-77), a game the book calls «inusitato»: 13 cards to each of the six players, the dealer too, and no discard (p. 76); whoever wants to go alone asks «Permesso» as before. The book offers «giuoco sciolto» instead, played by the rules of Dottore without a discard, where the most points wins (pp. 76-77); here it is the variant «sciolto_chosen» (nobody bids: the cards are dealt and play begins at once, each for himself), and the outcome of a general pass in Dummett (1980, p. 267) is the variant «all_pass_sciolto». The cards are counted one by one, two by two or three by three as agreed (p. 75). The payments of both are not printed. Marks: [D] documented, [R] our reading, [S] sources silent.",
-	"revision": 14,
+	"revision": 15,
 	"sources": {
 		"dummett1980": {
 			"cite": "Michael Dummett, The Game of Tarot, London: Duckworth, 1980, chapter XIII «Tarocco in Piedmont and Lombardy», pp. 258-279 (our scan is partial: printed page 268 is missing)",
@@ -21,7 +21,7 @@
 		}
 	},
 	"seats": {
-		"count": {"value":6,"source":"[D] Torino 1787, p. 76: «Del giuoco di Permesso in sei persone, o sia Sestilio»."}
+		"count": {"value":6,"source":"[D] Torino 1787, p. 76: «Del giuoco di Permesso in sei persone, o sia Sestilio». The rules of 1830 have no Permesso for six (Regole inalterabili, Torino 1830, Elenco, p. 7: «Al Permesso semplice in tre, quattro e cinque»)."}
 	},
 	"sides": {
 		"mode": {"value":"by_contract","source":"[D] Torino 1787, p. 76: «chi vuole andar a solo chiamerà Permesso, come è stato detto di sopra»: one against the rest; the giuoco sciolto makes each play for himself (contract sciolto)."}

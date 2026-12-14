@@ -1,6 +1,6 @@
 # Permesso for five (Permesso)
 
-5 players. In the book of 1787: pp. 74-75. Status: playable, with decisions of ours where the book is silent. Rules revision 14.
+5 players. In the book of 1787: pp. 74-75. Status: playable, with decisions of ours where the book is silent. Rules revision 15.
 
 This game is written as [Permesso for three](permesso_3.md) with differences.
 
@@ -98,7 +98,7 @@ This step: *Documented: from the book, pp. 60-61.*
 - If nobody else holds the wanted card, it is taken from the discard. *Sources silent, our decision, after Dummett (1980), p. 266.* Other reading: If nobody else holds the wanted card, it may not be asked for. Same as in [Permesso for three](permesso_3.md). <!-- rule: hand.exchange.card_not_held -->
 - The laid cards go to the holders unseen, drawn by lot. *Our reading: book, p. 61.* Other reading: Who gets which laid card: the declarer assigns them. Question 27 of the list: could be settled by a document in which the rule is printed or a trial with live players (who takes which of the laid cards in the exchange); see [the open questions](../rulesets/OPEN_QUESTIONS.md). Same as in [Permesso for three](permesso_3.md). <!-- rule: hand.exchange.give -->
 - Honours may not be laid down. *Our reading: book, pp. 34-35.* Other reading: Any card may be laid down. Question 31 of the list: could be settled by a document in which the rule is printed or the opinion of an expert (which cards may be laid down in the exchange); see [the open questions](../rulesets/OPEN_QUESTIONS.md). Same as in [Permesso for three](permesso_3.md). <!-- rule: hand.exchange.discard_honours_barred -->
-- Some cards are still allowed to be laid down (for example the Fool). *Our reading: book, pp. 34-35.* Same as in [Permesso for three](permesso_3.md). <!-- rule: hand.exchange.allowed_exceptions -->
+- Some cards are still allowed to be laid down (for example the Fool). *Our reading: book, pp. 34-35.* Other reading: There are no exceptions to the ban. Same as in [Permesso for three](permesso_3.md). <!-- rule: hand.exchange.allowed_exceptions -->
 
 ### The tricks
 
@@ -149,8 +149,8 @@ This step: *Documented: from the book, pp. 60-61.*
 - **Vola.** The book gives no figure and no rule of a vola inside Permesso; a premium of the table, not played. *Documented: Torino 1787, p. 100: «Vola, dicesi del fare tutte le basi»; the stake of a vola is agreed before the deal (p. 21 rule 10).* <!-- left_out: vola -->
 - **Marcio.** Two ways of playing (in coins or only for the game with marcio) are named but the book gives neither a line for the marcio at Permesso nor its payment; only the coin game is played. *Documented: Torino 1787, pp. 66, 99: the game may be played «unicamente a guadagnar la partita col marcio»; «Marcio, vale posta doppia … facendo o … a cui la partita è fissata».* <!-- left_out: marcio -->
 - **Draw money.** A drawn hand pays nothing in the ledger. *Documented: Torino 1787, p. 70: after a draw nothing is said of the stakes on the table.* <!-- left_out: draw_money -->
-- **Bagatto declared 1846.** The book of 1787 does not know it (Dummett 1980, p. 267: «also mentioned only in RI»). The engine cannot yet play a declaration by the lone player only, nor a payment that depends on it (question 17); a playable variant waits. *Documented: Torino [1846], part I, pp. 44-46 (pp. 44-45 read on the Academy's separate image of the «pagine mancanti»; also Prammatica [1846], pp. 20-21): the lone player may declare the Bagatto last, played «e qualche volta in cinque persone»: «oltre alla Partita gli altri giuocatori ti pagheranno trenta marche per caduno»; failing, he pays thirty to each, apart from the game.* <!-- left_out: bagatto_declared_1846 -->
-- **Permesso castrato.** A later custom of 1846, not in the book of 1787 (not in its index; Dummett 1980, p. 267: «mentioned only in RI»). Not played yet; a playable variant waits. *Documented: Torino [1846], part I, pp. 43-44; Prammatica [1846], p. 20: Permesso castrato, the pack without 24 small cards: «se in cinque, se ne distribuiranno dieci per ciascuno e se ne scarteranno quattro».* <!-- left_out: permesso_castrato -->
+- **Bagatto declared 1846.** The book of 1787 does not know it; the rules of 1830 print it as Permesso con Bagatto dichiarato ultimo, one «dichiarante» against the «difensori di Bagatto» (Regole inalterabili, Torino 1830, N.° 10, p. 25; Dummett 1980, p. 267: «also mentioned only in RI»). The engine cannot yet play a declaration by the lone player only, nor a payment that depends on it (question 17); a playable variant waits. *Documented: Torino [1846], part I, pp. 44-46 (pp. 44-45 read on the Academy's separate image of the «pagine mancanti»; also Prammatica [1846], pp. 20-21): the lone player may declare the Bagatto last, played «e qualche volta in cinque persone»: «oltre alla Partita gli altri giuocatori ti pagheranno trenta marche per caduno»; failing, he pays thirty to each, apart from the game.* <!-- left_out: bagatto_declared_1846 -->
+- **Permesso castrato.** A custom later than the book of 1787 (not in its index), printed by 1830: Regole inalterabili, Torino 1830, N.° 9, p. 24, the Permesso «privo delle ventiquattro piccole carte dipendenti dalla serie dei bastoni, spade, coppe e denari» (Dummett 1980, p. 267: «mentioned only in RI»). Not played yet; a playable variant waits. *Documented: Torino [1846], part I, pp. 43-44; Prammatica [1846], p. 20: Permesso castrato, the pack without 24 small cards: «se in cinque, se ne distribuiranno dieci per ciascuno e se ne scarteranno quattro».* <!-- left_out: permesso_castrato -->
 
 ## Sources
 
@@ -158,7 +158,8 @@ This step: *Documented: from the book, pp. 60-61.*
 |---|---|---|
 | Torino 1787 | Primi elementi e regole del giuoco de' tarocchi, Torino, Soffietti, 1787 | held |
 | Dummett (1980) | Michael Dummett, The Game of Tarot, London: Duckworth, 1980, chapter XIII «Tarocco in Piedmont and Lombardy», pp. 258-279 | held |
+| Regole inalterabili (1830) | Carlo O., Regole inalterabili per tutti i giuochi di tarocco detti di commercio, Torino, Stamperia Reale, 1830 | held |
 | Torino [1846], part I | L. B., Il giuocatore di tarocchi al tavoliere, part I (Grammatica del giuocatore), Torino, Serra, [1846] | held |
 | Prammatica [1846] | L. B., Prammatica del giuocatore di tarocchi ossia regole indispensabili per gli amatori di simile passatempo, Torino, Serra, [1846] | held |
 
-Generated from `rulesets/permesso_5.json`, rules revision 14. Do not edit: change the game file.
+Generated from `rulesets/permesso_5.json`, rules revision 15. Do not edit: change the game file.

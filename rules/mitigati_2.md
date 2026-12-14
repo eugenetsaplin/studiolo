@@ -1,6 +1,6 @@
 # Mitigati for two (Mitigati)
 
-2 players. In the book of 1787: pp. 85-87. Status: playable, with decisions of ours where the book is silent. Rules revision 14.
+2 players. In the book of 1787: pp. 85-87. Status: playable, with decisions of ours where the book is silent. Rules revision 15.
 
 Mitigati for two, «il giuoco di tutte le carte in due persone» of the Turin rulebook «Primi elementi e regole del giuoco de' tarocchi» (Torino, Soffietti, 1787, pp. 85-87), read on the scan: the whole pack is used; because 78 cards in the hand are «una confusa faragine» the dealer discards thirteen cards and his opponent twelve (honours never; read as exact, the other reading, up to thirteen, is in the source text), then the dealer deals again all the cards that remain, half each, keeping three more for the usual dealer's discard (pp. 85-86); honours and ten or more trumps are declared before the first trick is covered and paid in marche, Mitigati (Angel, Bagatto, Fool) separately (p. 86, tariff of pp. 93-95); the rest is as in Venticinque for two; the hand is won with 46 points, the Fool's card deducted, counted in pairs (p. 87); a revoke or a misdeal costs ten marche, «una ficcia» (p. 87). The size of the first deal is not printed; the file follows Dummett's reading (26 and 25); 39 and 39 cannot be, as no cards would be left for the second deal. Marks: [D] documented, [R] our reading, [S] sources silent.
 
@@ -131,7 +131,8 @@ This step: *Documented: from the book, p. 86.*
 ## Not played yet
 
 - **Bagatto discard.** Not played in this game: p. 85 says the honours are never put away («mai»), and the file bars them without exception (discard_honours_barred); the engine could play the exception (discard.allowed_exceptions), but the file does not list it. *Documented: Torino 1787, p. 34 (rule 38): «eccetto che Bagatto sia solo, senza il Folle»: the Bagatto may be put away when it is the only trump of the hand («solo» is so read since revision 2, as Dummett 1980, p. 259 reads it).* <!-- left_out: bagatto_discard -->
-- **Dummett payment.** A reconstruction by Dummett, not a source; not written. Prammatica [1846], pp. 24-25 prints payments of its own for this game, 65 and 130; not written either. *Documented: Dummett 1980, p. 263 (his guess, not PE): the winner receives 10 game points, or 20 if the loser has less than 23 card points, plus the amount by which he exceeds 46.* <!-- left_out: dummett_payment -->
+- **Dummett payment.** A reconstruction by Dummett, not a source; not written. Prammatica [1846], pp. 24-25 prints payments of its own for this game, 65 and 130, printed already in Regole inalterabili, Torino 1830, N.° 13, p. 30 as the gain of a vola: «la vincita in punti sarà di sessantacinque, e duplicandosi essi, di cento trenta»; not written either. *Documented: Dummett 1980, p. 263 (his guess, not PE): the winner receives 10 game points, or 20 if the loser has less than 23 card points, plus the amount by which he exceeds 46.* <!-- left_out: dummett_payment -->
+- **Name the suit.** Not played: the sense is uncertain (it seems to make a claim of revoke depend on the suit being named at the lead), and the table refuses a revoke. The book of 1787 does not print it. *Documented: Regole inalterabili, Torino 1830, N.° 13, p. 30: «Sarà obbligo speciale, a pena di nullità di rifiuto, di nominarsi nella prima giuocata unicamente la serie de' tarocchi che si giuoca, tanto più cambiandosi da spade in coppe ec.».* <!-- left_out: name_the_suit -->
 
 ## Sources
 
@@ -141,5 +142,6 @@ This step: *Documented: from the book, p. 86.*
 | Torino [1846], part I | L. B., Il giuocatore di tarocchi al tavoliere, part I (Grammatica del giuocatore), Torino, Serra, [1846] | held |
 | Dummett (1980) | M. Dummett, The Game of Tarot, London, Duckworth, 1980; chapter XIII, pp. 258-279 | held |
 | Prammatica [1846] | L. B., Prammatica del giuocatore di tarocchi ossia regole indispensabili per gli amatori di simile passatempo, Torino, Serra, [1846] | held |
+| Regole inalterabili (1830) | Carlo O., Regole inalterabili per tutti i giuochi di tarocco detti di commercio, Torino, Stamperia Reale, 1830 | held |
 
-Generated from `rulesets/mitigati_2.json`, rules revision 14. Do not edit: change the game file.
+Generated from `rulesets/mitigati_2.json`, rules revision 15. Do not edit: change the game file.

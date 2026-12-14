@@ -1,6 +1,6 @@
 # Doctor (Dottore)
 
-5 players. In the book of 1787: pp. 75-76. Status: playable, with decisions of ours where the book is silent. Rules revision 14.
+5 players. In the book of 1787: pp. 75-76. Status: playable, with decisions of ours where the book is silent. Rules revision 15.
 
 Dottore (Torino 1787, «Del giuoco del Dottore», pp. 75-76), the game for five that the book describes in passing: dealt as Permesso for five (15 cards, 18 to the dealer who puts away three), but «non si chiamano, nè si cambiano carte» and «ognuno giuoca il suo giuoco»: each for himself, and the most points wins. The cards are counted one by one, two by two or three by three as the players agree (p. 75). The cards keep their usual values (Torino 1787, pp. 13-14; Torino [1846], part I, p. 47: «Le carte hanno lo stesso valore come al venticinque»). The payment, the lead of the first hand and the count of the Fool are not printed; those are ours, marked. Giuoco sciolto of Sestilio uses these rules.
 
@@ -101,7 +101,7 @@ This step: *Documented: from the book, p. 75.*
 
 ## Not played yet
 
-- **Declarations ri.** Not played: the book of 1787 prints no declarations for the Dottore, and no tariff is known. *Documented: Dummett 1980, p. 263: the rules of 1830 «mention declarations» at the Dottore. The Prammatica [1846] is said to have them too (pp. 8 and 22: not read here).* <!-- left_out: declarations_ri -->
+- **Declarations ri.** Not played: the book of 1787 prints no declarations for the Dottore, and no tariff is known. *Documented: Regole inalterabili, Torino 1830, N.° 11, p. 27: whoever commits a completed fault «va sottoposto al pagamento dell' accusazione perdendo la sua, e con essa tutti i suoi punti indistintamente»; the code names the «accusazione», the declaration, as a thing known and does not say what is declared or what it is worth (Dummett 1980, p. 263: the rules of 1830 «mention declarations» at the Dottore). The Prammatica [1846] is said to have them too (pp. 8 and 22: not read here).* <!-- left_out: declarations_ri -->
 - **Dottore other numbers.** The book names only five players; other numbers are not offered. *Documented: Torino 1787, p. 76: «al Dottore si giuoca pure tra cinque persone».* <!-- left_out: dottore_other_numbers -->
 
 ## Sources
@@ -112,5 +112,6 @@ This step: *Documented: from the book, p. 75.*
 | Dummett (1980) | Michael Dummett, The Game of Tarot, London: Duckworth, 1980, chapter XIII «Tarocco in Piedmont and Lombardy», pp. 258-279 | held |
 | Torino [1846], part I | L. B., Il giuocatore di tarocchi al tavoliere, part I (Grammatica del giuocatore), Torino, Serra, [1846] | held |
 | Prammatica [1846] | L. B., Prammatica del giuocatore di tarocchi ossia regole indispensabili per gli amatori di simile passatempo, Torino, Serra, [1846] | held |
+| Regole inalterabili (1830) | Carlo O., Regole inalterabili per tutti i giuochi di tarocco detti di commercio, Torino, Stamperia Reale, 1830 | held |
 
-Generated from `rulesets/dottore.json`, rules revision 14. Do not edit: change the game file.
+Generated from `rulesets/dottore.json`, rules revision 15. Do not edit: change the game file.

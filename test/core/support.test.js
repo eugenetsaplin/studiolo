@@ -133,8 +133,16 @@ test('alts: every leaf with an alt is listed with whether the core plays it', ()
 	assert.equal(alts['cards.fool_no_tricks'].supported, true);
 	const v = load('venticinque', 2);
 	assert.deepEqual(v.support.alts.map((a) => [a.path, a.alt, a.supported]), [
-		['seats.dealer_rotation', 'loser_deals', true], ['cards.fool_exchange_card', 'owner_choice', true], ['cards.fool_no_tricks', 'give_fool', true], ['hand.phases[discard].settings.counts_for', 'nobody', true], ['hand.phases[count].settings.dealer_forfeit', true, true],
+		['seats.dealer_rotation', 'loser_deals', true], ['cards.fool_exchange_card', 'owner_choice', true], ['cards.fool_no_tricks', 'give_fool', true], ['hand.phases[discard].settings.counts_for', 'discarder', true], ['hand.phases[count].settings.dealer_forfeit', true, true],
 	]);
+	// revision 15: three leaves got an alt the core plays; each is proved by a hand played with it (the tests named here)
+	const alt15 = (id, n, path) => load(id, n).support.alts.find((a) => a.path === path);
+	for (const [id, n] of [['permesso_3', 3], ['permesso_4', 4], ['permesso_7', 7], ['chiamare_il_re', 4]]) {
+		const a = alt15(id, n, 'hand.phases[exchange].settings.allowed_exceptions');
+		assert.deepEqual([a.alt, a.supported], [[], true], id); // played: test/core/exchange.test.js, «with the alt allowed_exceptions []»
+	}
+	const sec = alt15('chiamare_il_re', 4, 'hand.phases[call_partner].settings.secret');
+	assert.deepEqual([sec.alt, sec.supported], [false, true]); // played: test/core/call-king.test.js, «with the alt secret false»
 	const p4 = load('partita_4', 4);
 	assert.ok(p4.support.alts.some((a) => a.path === 'seats.first_dealer' && a.alt === 'draw_high' && a.supported));
 	assert.deepEqual(load('meno', 2).support.alts.map((a) => [a.path, a.alt, a.supported]), [['cards.fool_exchange_to', 'opponent_side', true], ['cards.fool_exchange_card', 'cheapest', true], ['cards.fool_no_tricks', 'give_fool', true], ['match.dealer_rounds', 2, true], ['hand.phases[result].settings.tie', 'no_game_points', true], ['hand.phases[settle].settings.mode', 'losers_pay_winner', true]]);

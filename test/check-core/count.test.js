@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DECK } from '../../core/index.js';
-import { load, loadWith, phaseOf, SIX, newH, deal, playOut } from './lib.mjs';
+import { load, loadWith, phaseOf, getFile, SIX, newH, deal, playOut } from './lib.mjs';
 
 const VAL = (c) => {
 	if (['T20', 'T1', 'T0'].includes(c)) return 5;
@@ -31,12 +31,21 @@ const SPEC = {
 	meno: { g: 2, odd: 'half_point', win: 'fewest', gp: 0, settle: 'worst', share: true, give: 'choice', to: 'winner' },
 };
 
+// the rule the game file states for the dealer's discard (discard.counts_for, the main value): 'nobody' leaves it out of every count
+// (revision 15, Venticinque for two: 50 cards), any other value counts it for the dealer, who is the one discarding here
+function discardCounted(id, alt = false) {
+	const d = getFile(id).hand.phases.find((p) => p.id === 'discard');
+	const leaf = d && d.settings.counts_for;
+	const v = leaf && (alt ? leaf.alt : leaf.value);
+	return v !== 'nobody';
+}
+
 function units(n, pairs) {
 	if (!pairs) return Array.from({ length: n }, (_, i) => [i]);
 	return [[0, 2], [1, 3]];
 }
 
-function checkHand(id, n, h, sp, stake = 1, g = sp.g) {
+function checkHand(id, n, h, sp, stake = 1, g = sp.g, alt = false) {
 	const sn = h.snapshot();
 	const res = h.result();
 	const dealer = sn.dealer;
@@ -73,7 +82,7 @@ function checkHand(id, n, h, sp, stake = 1, g = sp.g) {
 	const us = units(n, sp.pairs);
 	const pts = us.map((u) => {
 		const cards = u.flatMap((q) => sn.won[q]);
-		if (u.includes(dealer)) cards.push(...sn.discard[dealer]);
+		if (u.includes(dealer) && discardCounted(id, alt)) cards.push(...sn.discard[dealer]);
 		return refCount(cards, g, sp.odd);
 	});
 	us.forEach((u, i) => u.forEach((q) => assert.equal(res.points[q], pts[i], `${id}/${n}: points of seat ${q}`)));
@@ -118,6 +127,16 @@ test('random hands: the Fool\'s exchange, the points, the winners and the paymen
 	}
 });
 
+test('venticinque for two with the alt discarder: the discard counts for the dealer (53 cards, never a tie), the reference agrees', () => {
+	const g = load('venticinque', 2, { alts: ['hand.phases[discard].settings.counts_for'] });
+	for (let i = 0; i < 100; i++) {
+		const h = newH(g, `ct-alt-${i}`, i % 2);
+		playOut(h, { seed: `calt${i}`, pick: pickRandom });
+		const r = checkHand('venticinque', 2, h, SPEC.venticinque, 1, 2, true);
+		assert.ok(r.winners.length === 1, 'an odd number of half points cannot tie');
+	}
+});
+
 test('the stake option sets the payment (partita_3 stake 5, meno 6 seats stake 10)', () => {
 	for (const [id, n, stake] of [['partita_3', 3, 5], ['meno', 6, 10], ['partita_4', 4, 2]]) {
 		const g = load(id, n, { options: { stake } });
@@ -155,26 +174,44 @@ test('morto: one stock card per trick to the trick winner, in stock order, the F
 	}
 });
 
-// dealer_forfeit true: a dealer who wins no trick gives his discard to the winner of the last trick
-test('dealer_forfeit true sends the discard of a dealer without tricks to the last trick winner; false keeps it', () => {
+// dealer_forfeit true: a dealer who wins no trick gives his discard to the winner of the last trick. It is read only when the discard
+// counts for the dealer: the main reading of Venticinque (counts_for nobody) never reads it, so the alt `discarder` is switched on here.
+const FORFEIT_HAND = () => {
 	const strong = [...Array.from({ length: 21 }, (_, i) => 'T' + (i + 1)), 'swords:K', 'batons:K', 'cups:K', 'coins:K'];
-	const p = deal([28, 25], [[], strong]);
-	const play = (forfeit) => {
-		const g = loadWith('venticinque', 2, (f) => {
-			phaseOf(f, 'count').settings.dealer_forfeit = { value: forfeit, source: '[S] test' };
-		});
-		const h = newH(g, 'df', 0, { preset: p });
-		playOut(h, { pick: (hh, seat, legal) => legal[0] });
-		return h;
-	};
-	const yes = play(true);
+	return deal([28, 25], [[], strong]);
+};
+const ALT_DISCARDER = { alts: ['hand.phases[discard].settings.counts_for'] };
+const playForfeit = (forfeit, extra) => {
+	const g = loadWith('venticinque', 2, (f) => {
+		phaseOf(f, 'count').settings.dealer_forfeit = { value: forfeit, source: '[S] test' };
+	}, extra);
+	const h = newH(g, 'df', 0, { preset: FORFEIT_HAND() });
+	playOut(h, { pick: (hh, seat, legal) => legal[0] });
+	return h;
+};
+
+test('with the alt discarder (discard counts for the dealer), dealer_forfeit true sends the discard of a dealer without tricks to the last trick winner; false keeps it', () => {
+	const yes = playForfeit(true, ALT_DISCARDER);
 	assert.equal(yes.snapshot().won[0].length, 0, 'the dealer won no card');
 	const disc = yes.snapshot().discard[0];
 	const v = disc.reduce((a, c) => a + 12 * VAL(c) - 6, 0);
+	assert.ok(v > 0);
 	assert.equal(yes.result().points[0], 0);
-	const no = play(false);
+	const no = playForfeit(false, ALT_DISCARDER);
 	assert.equal(no.result().points[0], v);
 	assert.equal(no.result().points[1] + v, yes.result().points[1]);
+});
+
+test('main reading (discard counts for nobody): dealer_forfeit true or false changes nothing, the discard is in nobody\'s count', () => {
+	const yes = playForfeit(true);
+	const no = playForfeit(false);
+	assert.equal(yes.snapshot().won[0].length, 0, 'the dealer won no card');
+	for (const h of [yes, no]) {
+		assert.equal(h.result().points[0], 0);
+		const won1 = h.snapshot().won[1];
+		assert.equal(h.result().points[1], refCount(won1, 2, 'half_point'), 'the other side counts its own cards only');
+	}
+	assert.deepEqual(yes.result().points, no.result().points);
 });
 
 test('venticinque_3 give_fool: an owner who won nothing gives the Fool itself to the winner of the Fool\'s trick', () => {

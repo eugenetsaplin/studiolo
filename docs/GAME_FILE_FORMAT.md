@@ -82,7 +82,7 @@ The marks:
 
 A [S] leaf has by when it follows the reading of a source (dummett1980, torino1846, …); a [S] leaf without by is our own decision, the same as by: ours.
 
-A leaf whose source is not the 1787 book names the source in the text («[D] Dummett 1980, p. 261 (after RI): …») and may also set `by`. A number in a `source` always carries its page.
+A leaf whose source is not the 1787 book names the source in the text (`[D] Dummett 1980, p. 261: …`). A leaf that follows Dummett's reconstruction where the sources are silent is [S] with `by: dummett1980` and his page, and its text says what the period source prints and what it does not (revision 15) and may also set `by`. A number in a `source` always carries its page.
 
 **Unused leaves.** A file converted from an older format lists every setting of that format, also those the game never reads (the race target of a match that is a fixed number of hands, the dry-hand line when a won hand is always one game point). Such a leaf carries `"unused": true` after `source`: it keeps its `value` and `source`, so the file still lists the setting and the check against the older format still matches it word for word, but the rules page, the short version and the generated pages leave it out. Mark a leaf only when no reading of the file can reach it; a setting that says something true about the game (`max_stake`: no doubling) stays a shown rule.
 
@@ -100,7 +100,7 @@ A leaf whose source is not the 1787 book names the source in the text («[D] Dum
 | `id` | id | yes | everything | game id, also the file name |
 | `extends` | id | no | loader | game file this one inherits from (section 7.3) |
 | `family` | id | no | site | groups games on the site (`permesso`, `venticinque`) |
-| `status` | `documented` / `playable_with_decisions` / `from_later_source` / `draft` | no | site | the grade of clarity of the first reading; `from_later_source` for Venticinque for three (RI 1830 through Dummett) |
+| `status` | `documented` / `playable_with_decisions` / `from_later_source` / `draft` | no | site | the grade of clarity of the first reading; `from_later_source` for Venticinque for three (Torino [1846], with Dummett's reconstruction where it is silent) |
 | `about` | string | yes | site, developers | one paragraph in English: what the game is, what is ours |
 | `versions` | object of integers | no | engine, journal | rule versions; a journal of a table records them |
 | `revision` | integer ≥ 1 | no | journal, site | number of the last Studiolo rules revision that changed this file; the log is `rulesets/REVISIONS.md`; a journal of a table records it |
@@ -194,7 +194,7 @@ When `sets.honours` is absent, the honours are the counters worth 5 of `card_poi
 | `fool_exchange` | bool | the owner gives a plain card for the Fool at the end of the hand (p. 52) | `true` with `excuse` | count |
 | `fool_exchange_card` | enum | `cheapest` (engine picks), `owner_choice` (the owner picks, p. 52 «qualunque gli piaccia») | `cheapest` | count |
 | `fool_exchange_to` | enum | `opponent_side`; `trick_winner` (the winner of the trick in which the Fool was shown: Quintilio, Sestilio, Settilio, pp. 77-78) | `opponent_side` | count |
-| `fool_no_tricks` | enum | `give_none` (format 2), `give_fool` (a side without tricks gives the Fool itself: Dummett 1980, p. 259, after RI) | `give_none` | count |
+| `fool_no_tricks` | enum | `give_none` (format 2), `give_fool` (a side without tricks gives the Fool itself: Dummett 1980, p. 259; Prammatica [1846], p. 6) | `give_none` | count |
 | `fool_last_trick` | enum | `kept`, `lost` | `kept` | tricks |
 | `fool_show_any_time` | bool | `true`: on his own turn (leading or answering) the owner of an open Fool may show it and lay it among his won cards (Baronetti, p. 50 «solo mi basterà mostrarlo»). This is not his play: the next card of that pile turns at once and he still plays a card. He may play the Fool into a trick instead; then it is the excuse (it takes nothing and is not lost). He cannot show it as his last card. It needs `open_piles`. The cards laid aside count as the seat's won cards | `false` | tricks, open_piles, count |
 
@@ -241,7 +241,7 @@ An option's value reaches the rules through an amount `{"option": "stake"}` (sec
 
 ### 7.2 `variants`: customs and later sources
 
-A variant is a named patch on the game file, chosen when the table is made. It carries its own source. Examples: Consiglio's two customs (p. 97, «presso cert'uni … presso altri»), Bagatt'ultimo's local exception (p. 96, «Eccettuazione»), Sestilio «a giuoco sciolto» (pp. 76-77), a rule set «after the rules of 1830» beside the book's.
+A variant is a named patch on the game file, chosen when the table is made. It carries its own source. Examples: Consiglio's two customs (p. 97, «presso cert'uni … presso altri»), Bagatt'ultimo's local exception (p. 96, «Eccettuazione»), Sestilio «a giuoco sciolto» (pp. 76-77).
 
 ```json
 "variants": [
@@ -412,7 +412,7 @@ Example (Baronetti, from the book):
 | `discard_honours_barred` | bool | the honours (`set:honours`) may not be put away (format 2) | `true` |
 | `barred` | selectors | cards that may not be put away, when more than the honours (Partita, p. 90: «Bagatto non iscartasi, nè alcun Re») | none |
 | `allowed_exceptions` | selectors | barred cards allowed under a condition: `[{"if": {"hand_lacks": "T0", "hand_count": {"of": "trumps", "max": 1}}, "any": ["T1"]}]` (p. 34: the Bagatto when it is the only trump and the hand has no Fool) | none |
-| `counts_for` | enum | whose points this discard joins: `discarder`, `dealer`, `nobody`, `discarder_unless_no_tricks`; needed when a hand has two discards (Mitigati for two, pp. 85-86); with one discard, format 2 `count.dealer_forfeit` says the same and wins if both are given, except that `nobody` always wins over it (revision 11: the discard is out of the count, Venticinque for two, the other reading of question 32) | `discarder` |
+| `counts_for` | enum | whose points this discard joins: `discarder`, `dealer`, `nobody`, `discarder_unless_no_tricks`; needed when a hand has two discards (Mitigati for two, pp. 85-86); with one discard, format 2 `count.dealer_forfeit` says the same and wins if both are given, except that `nobody` always wins over it (revision 11: the discard is out of the count; since revision 15 this is the played value of Venticinque for two, question 32) | `discarder` |
 | `announce` | enum | `ho_scartato` (pp. 54, 60: after the words the discard cannot change), `none` | `ho_scartato` |
 | `face` | enum | `down`, `up` | `down` |
 
@@ -428,7 +428,7 @@ Throwing the deal in by unanimous consent (pp. 29-30, 98: «cambiar le carte …
 |---|---|---|---|
 | `consent` | enum | `unanimous` | `unanimous` |
 | `what` | enum | `redeal`, `replace_some`, `either` | `redeal` |
-| `windows` | list | phase ids after which it may be proposed (Venticinque for three by RI: after each packet round) | `["deal"]` |
+| `windows` | list | phase ids after which it may be proposed (Venticinque for three, after Dummett's reconstruction: after each packet round) | `["deal"]` |
 
 Actions: `propose_a_monte {what}`, `agree`, `refuse`. A proposer who withdraws pays (penalty `a_monte_retract`, p. 30). Events: `a_monte {result}`.
 
@@ -671,7 +671,7 @@ The match wraps the hand. Format 2 keys keep their names.
 
 | key | type | values | default |
 |---|---|---|---|
-| `kind` | enum | `single_hand`; `fixed_hands` (`hands` hands); `race` (to `target` game points); `running_total` (Venticinque for three by RI: `rounds` rounds, each seat scores its points less `round_target`, the greatest total wins if it is above zero (Torino [1846], part I, p. 34: «Vince chi ha … un maggior numero di punti»), as the core plays it; Dummett 1980, p. 260 has the first player to reach a positive total in the last round); `ledger` (stakes accumulate hand after hand; with `dealer_rounds` the match ends after that many rounds of dealers, the greatest balance wins and equal balances are a draw, «pace»; without it the table ends the match when the players leave) | from `hands`: 0 → `race`, N → `fixed_hands`; no match section → `single_hand` |
+| `kind` | enum | `single_hand`; `fixed_hands` (`hands` hands); `race` (to `target` game points); `running_total` (Venticinque for three, Torino [1846] with Dummett's reconstruction: `rounds` rounds, each seat scores its points less `round_target`, the greatest total wins if it is above zero (Torino [1846], part I, p. 34: «Vince chi ha … un maggior numero di punti»), as the core plays it; Dummett 1980, p. 260 has the first player to reach a positive total in the last round); `ledger` (stakes accumulate hand after hand; with `dealer_rounds` the match ends after that many rounds of dealers, the greatest balance wins and equal balances are a draw, «pace»; without it the table ends the match when the players leave) | from `hands`: 0 → `race`, N → `fixed_hands`; no match section → `single_hand` |
 | `target` | number | format 2: the game points a `race` is played to | `5` |
 | `hands` | integer | format 2 (0 = race) | — |
 | `tiebreak` | enum | format 2: `none`, `card_points` | `none` |
@@ -867,7 +867,7 @@ How each game of the book is written; «open» refers to `FORMAT_OPEN_POINTS.md`
 | Baronetti (47-53) | 2, each | deal (`piles` [10,10,10,9]), tricks (`play_from: pile_tops`), open_piles, count, result (`threshold` 46) | `fool_show_any_time` | 3 |
 | Mitigati for two (85-87) | 2, each | deal, discard (`each`, by role 13/12, `up_to`), deal (`from: rest`, `half_rest`, extra 3), discard, declarations (`before_first_trick_covered`), tricks, count (`fool_card: deducted`), result (`threshold` 46), settle | first deal size `[R]` | 4 |
 | Bagatt'ultimo (91-96) | 3, each | deal (packets 5,10,10), discard, declarations, tricks, count (`group` 3), result (`threshold` 26), settle (payments Bagatto last) | variant «Eccettuazione» | 5 |
-| Venticinque for three (8; RI) | 3, each | deal, a_monte (windows), discard, tricks, count (`group` 3), result, settle | `status: from_later_source`; match `running_total` | 6 |
+| Venticinque for three (8; Torino [1846], Dummett) | 3, each | deal, a_monte (windows), discard, tricks, count (`group` 3), result, settle | `status: from_later_source`; match `running_total` | 6 |
 | Partita for three (87-88) | 3, each | as Venticinque, 25/25/28 | settle `losers_pay_winner` | 7 |
 | Permesso for three (58-70) | 3, `by_contract` | deal, discard, bidding, exchange, tricks, count, result (`declarer_threshold` 46, bands), settle (`declarer_vs_each`, Onoranza + per 5 points) | contracts three/two/one/sans_prendre | 8, 9, 10 |
 | Quadrilio (71-74) | 4 | extends Permesso 3: hand 19, extra 2 (`up_to`), tie `declarer_loses` | | 11 |

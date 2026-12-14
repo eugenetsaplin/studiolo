@@ -1,6 +1,6 @@
 # Morto
 
-2 players. In the book of 1787: pp. 57-58. Status: playable, with decisions of ours where the book is silent. Rules revision 14.
+2 players. In the book of 1787: pp. 57-58. Status: playable, with decisions of ours where the book is silent. Rules revision 15.
 
 Morto, «Del giuoco del Morto» (Torino 1787, pp. 57-58, read on the scan; Torino [1846], part I, pp. 47-49): two players, played as Venticinque for two (p. 57), but the 25 cards left over are a closed stock and the winner of every trick takes its top card, shows it and adds it to his points (pp. 57-58). All 78 cards count (91 points). Trumps, card values, Fool, deal, discard, play and count are those of venticinque.json. The match around the hand is ours [S]; who draws for a trick won with the Fool shown is our reading [R] of p. 57 («Chi pertanto prende il punto piglia volta per volta»): pp. 57-58 are silent on the Fool shown in a trick. The 1846 book adds declarations and Bagatto ultimo to this game; Torino 1787 has none, so they are not played. Marks: [D] documented, [R] our reading, [S] sources silent. A Fool drawn from the stock goes to the drawer's points like any card: Torino 1787, p. 57, «o buona, o cattiva, che capiti ad essere».
 
@@ -111,4 +111,4 @@ This step: *Documented: from the book, p. 57.*
 | Dummett (1980) | Michael Dummett, The Game of Tarot, London: Duckworth, 1980, chapter XIII «Tarocco in Piedmont and Lombardy», pp. 258-279 | held |
 | Torino [1846], part I | L. B., Il giuocatore di tarocchi al tavoliere, part I (Grammatica del giuocatore), Torino, Serra, [1846] | held |
 
-Generated from `rulesets/morto.json`, rules revision 14. Do not edit: change the game file.
+Generated from `rulesets/morto.json`, rules revision 15. Do not edit: change the game file.

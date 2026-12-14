@@ -4,7 +4,7 @@
 	"family": "dottore",
 	"status": "playable_with_decisions",
 	"about": "Dottore (Torino 1787, «Del giuoco del Dottore», pp. 75-76), the game for five that the book describes in passing: dealt as Permesso for five (15 cards, 18 to the dealer who puts away three), but «non si chiamano, nè si cambiano carte» and «ognuno giuoca il suo giuoco»: each for himself, and the most points wins. The cards are counted one by one, two by two or three by three as the players agree (p. 75). The cards keep their usual values (Torino 1787, pp. 13-14; Torino [1846], part I, p. 47: «Le carte hanno lo stesso valore come al venticinque»). The payment, the lead of the first hand and the count of the Fool are not printed; those are ours, marked. Giuoco sciolto of Sestilio uses these rules.",
-	"revision": 14,
+	"revision": 15,
 	"sources": {
 		"dummett1980": {
 			"cite": "Michael Dummett, The Game of Tarot, London: Duckworth, 1980, chapter XIII «Tarocco in Piedmont and Lombardy», pp. 258-279 (our scan is partial: printed page 268 is missing)",
@@ -28,6 +28,12 @@
 			"cite": "L. B., Prammatica del giuocatore di tarocchi ossia regole indispensabili per gli amatori di simile passatempo, Torino, Serra, [1846] (separate issue, cover dated 1846, deposited 27 December 1845; reprinted from the same setting, same pages, as part II of Il giuocatore di tarocchi al tavoliere, Torino, Serra, [1846])",
 			"short_ru": "Prammatica [1846]",
 			"short_en": "Prammatica [1846]",
+			"held": true
+		},
+		"ri1830": {
+			"cite": "Carlo O., Regole inalterabili per tutti i giuochi di tarocco detti di commercio, Torino, Stamperia Reale, 1830 (Oxford, Bodleian Library, Jessel f.937, read whole; the title page gives the author only as «di Carlo O» and a row of dots; a code of fines, «emende», for misdeals, revokes, forbidden discards and signals in sixteen games, which assumes the games are known)",
+			"short_ru": "Regole inalterabili (1830)",
+			"short_en": "Regole inalterabili (1830)",
 			"held": true
 		}
 	},
@@ -66,7 +72,7 @@
 				"settings": {
 					"hand_size": {"value": 15, "source": "[D] Torino 1787, p. 75: «si danno tante carte come al Permesso in cinque»; p. 74: «si danno quindici carte per ciascun giuocatore». Torino [1846], part I, p. 46 repeats it: «Si danno quindici carte»."},
 					"dealer_extra": {"value":3,"source":"[D] Torino 1787, p. 75: «se ne scartano tre da chi dà le carte secondo il solito»: three over for the dealer."},
-					"packets": {"value":"dealer_choice","source":"[R] Torino 1787, p. 59 (said for Permesso): the way of dealing is the dealer's, announced before the cut."},
+					"packets": {"value":"dealer_choice","source":"[R] Torino 1787, p. 59 (said for Permesso): the way of dealing is the dealer's, announced before the cut. The rules of 1830 allow no packet over five at the Dottore (Regole inalterabili, Torino 1830, p. 11: «la distribuzione dei tarocchi non potrà eccedere il numero di cinque per volta»); not played."},
 					"packets_announced": {"value":true,"source":"[R] Torino 1787, p. 59: announced before the cut; the Dottore sends to Permesso for the deal."},
 					"dead": {"value":"none","source":"[R] Torino 1787, p. 74: 5 × 15 + 3 = 78."}
 				}
@@ -80,7 +86,7 @@
 					"count": {"value":3,"source":"[D] Torino 1787, p. 75: «se ne scartano tre»."},
 					"count_mode": {"value":"exact","source":"[D] Torino 1787, p. 75: «tre»; as in Permesso for five (p. 74)."},
 					"discard_honours_barred": {"value":true,"source":"[R] Torino 1787, p. 75: «secondo il solito»: as usual, the honours are not put away (general rule 38, p. 34).","alt":false},
-					"allowed_exceptions": {"value": [{"if": {"hand_lacks": "T0", "hand_count": {"of": "trumps", "max": 1}}, "any": ["T1"]}], "source": "[R] Torino 1787, p. 34 (rule 38): «eccetto che Bagatto sia solo, senza il Folle»: «solo» is read as the only trump of the hand, as Dummett 1980, p. 259 reads this rule («neither the Folle nor any other trump»). Revision 1 read it as «holding no Fool». Other reading: no exception, as the rules of 1830 have it (Dummett, p. 259).", "alt": []},
+					"allowed_exceptions": {"value": [{"if": {"hand_lacks": "T0", "hand_count": {"of": "trumps", "max": 1}}, "any": ["T1"]}], "source": "[R] Torino 1787, p. 34 (rule 38): «eccetto che Bagatto sia solo, senza il Folle»: «solo» is read as the only trump of the hand, as Dummett 1980, p. 259 reads this rule («neither the Folle nor any other trump»). Revision 1 read it as «holding no Fool». Other reading (alt []): no exception, as the rules of 1830 have it: the Dottore's discard «può regolarsi come quello specificato nel N.° 4 a venticinque carte» (Regole inalterabili, Torino 1830, N.° 11, p. 27), where the honours, the Fool named, are barred with no exception (p. 17) and the five highest trumps too (p. 16, not played); Dummett 1980, p. 259 reports the same.", "alt": []},
 					"counts_for": {"value": "discarder", "alt": "discarder_unless_no_tricks", "source": "[R] Torino 1787, p. 21, rule 10 (for every game), lists among the things to be agreed before the deal whether a player «avendo o il Folle, o lo scarto» loses the «vola»: it supposes that a player with no trick may keep his discard, and no Turin book prints the contrary for a game with one discard. Pages 75-76 do not say whose points the discard joins; ours: the dealer's. Other reading: a side with no trick gives the discard to the taker of the last trick. That a player with no trick loses his discard is printed only in Prammatica [1846], pp. 24-25, n. 15 «Mittigati in due collo scarto compito», a game for two: «La così detta vola … perde i punti dei due scarti, tanto piccolo che grande», and the Fool with them («e con essi anche il Folle»); the page does not say who gains them. Dummett 1980, p. 259 gives a rule for it («they must surrender the discarded cards to the player or side winning the last trick») and names no source. See OPEN_QUESTIONS.md, question 1.", "replace": {"with":["expert","document","bots"],"what":"the discard of a player who won no trick: kept or lost","q":1}},
 					"announce": {"value":"ho_scartato","source":"[R] Torino 1787, p. 60 (Permesso): after the words the discard cannot change; «secondo il solito»."}
 				}
@@ -159,7 +165,7 @@
 		}
 	},
 	"left_out": [
-		{"id":"declarations_ri","source":"[D] Dummett 1980, p. 263: the rules of 1830 «mention declarations» at the Dottore. The Prammatica [1846] is said to have them too (pp. 8 and 22: not read here).","why":"Not played: the book of 1787 prints no declarations for the Dottore, and no tariff is known."},
+		{"id":"declarations_ri","source":"[D] Regole inalterabili, Torino 1830, N.° 11, p. 27: whoever commits a completed fault «va sottoposto al pagamento dell' accusazione perdendo la sua, e con essa tutti i suoi punti indistintamente»; the code names the «accusazione», the declaration, as a thing known and does not say what is declared or what it is worth (Dummett 1980, p. 263: the rules of 1830 «mention declarations» at the Dottore). The Prammatica [1846] is said to have them too (pp. 8 and 22: not read here).","why":"Not played: the book of 1787 prints no declarations for the Dottore, and no tariff is known."},
 		{"id":"dottore_other_numbers","source":"[D] Torino 1787, p. 76: «al Dottore si giuoca pure tra cinque persone».","why":"The book names only five players; other numbers are not offered."}
 	]
 }

@@ -24,7 +24,7 @@
 		}
 	},
 	"versions": {"big_rules": 2, "match_rules": 4},
-	"revision": 14,
+	"revision": 15,
 	"converted_from": {
 		"format": 2,
 		"file": "TRIONFI, our game on Steam: core/rulesets/morto.json",
@@ -119,7 +119,7 @@
 				"module": "result",
 				"settings": {
 					"winner": {"value": "more_points", "source": "[D] Torino 1787, p. 54: «Chi fa dei punti più dell'altro compagno»."},
-					"tie": {"value": "no_game_points", "source": "[D] Torino 1787, p. 54 (Venticinque, which Morto follows, p. 57): equal points, «faremo eguali; nè l'uno, nè l'altro avrà guadagnato». In Morto all 78 cards count, so 45½ each can happen."},
+					"tie": {"value": "no_game_points", "source": "[D] Torino 1787, p. 54 (Venticinque, which Morto follows, p. 57): equal points, «saremo eguali; nè l'uno, nè l'altro avrà guadagnato». In Morto all 78 cards count, so 45½ each can happen."},
 					"game_points": {"value": "one", "source": "[R] Torino 1787, p. 57: Morto «non giuocasi altrimente che a Venticinque»; there (p. 54) a won hand is a game won and nothing more; premiums only by agreement (pp. 21, 55, 99).", "by": "ours", "pages": [57]},
 					"shut_num": {"value": 1, "source": "[S] Ours, from Duello, unused in Morto (game_points is \"one\"); kept so that the file lists every rule.", "unused": true},
 					"shut_den": {"value": 3, "source": "[S] Ours, from Duello, unused in Morto (game_points is \"one\"); kept so that the file lists every rule.", "unused": true}

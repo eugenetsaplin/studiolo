@@ -5,7 +5,7 @@
 	"family": "permesso",
 	"status": "playable_with_decisions",
 	"about": "Settilio, Permesso for seven (Torino 1787, «Del giuoco di Permesso in sette persone, o sia Settilio», p. 77, and the Fool of pp. 77-78), «giuoco bizzarro»: 11 cards to each of the seven players and one card over «per lo scarto»; the rest is said to be as in Quintilio and Sestilio. The book does not say who takes the card over; ours, as the dealer, who then puts one card away. Giuoco sciolto is inherited from Sestilio because «come sopra è stato detto di Quintilio, e Sestilio» (p. 77); that it applies with seven is our reading, and so is the card over: in the free game too it is the dealer's and he puts one card away, since 7 × 11 leaves one (the book's «no discard» of p. 77 is said of six).",
-	"revision": 14,
+	"revision": 15,
 	"sources": {
 		"dummett1980": {
 			"cite": "Michael Dummett, The Game of Tarot, London: Duckworth, 1980, chapter XIII «Tarocco in Piedmont and Lombardy», pp. 258-279 (our scan is partial: printed page 268 is missing)",
@@ -15,7 +15,7 @@
 		}
 	},
 	"seats": {
-		"count": {"value":7,"source":"[D] Torino 1787, p. 77: «Del giuoco di Permesso in sette persone, o sia Settilio»."}
+		"count": {"value":7,"source":"[D] Torino 1787, p. 77: «Del giuoco di Permesso in sette persone, o sia Settilio». The rules of 1830 have no Permesso for seven (Regole inalterabili, Torino 1830, Elenco, p. 7: «Al Permesso semplice in tre, quattro e cinque»)."}
 	},
 	"sides": {
 		"mode": {"value":"by_contract","source":"[D] Torino 1787, p. 77: «Il rimanente si farà come sopra è stato detto di Quintilio, e Sestilio»: one against the rest."}
@@ -102,7 +102,7 @@
 					"count": {"value":1,"source":"[D] Torino 1787, p. 77: «una carta sola resterà per lo scarto»: one card is put away."},
 					"count_mode": {"value":"exact","source":"[R] Torino 1787, p. 77: one card put away; exactly one, as the hand must have 11 cards for the tricks."},
 					"discard_honours_barred": {"value":true,"source":"[R] Torino 1787, p. 34 (general rule 38): «cioè nessun Re, nè l'Angelo, nè il Folle, nè Bagatto si potrà scartare»; the Permesso sections (pp. 59-60) do not repeat it, so the general rule is carried over. Other reading: the Permesso discard is free.","alt":false},
-					"allowed_exceptions": {"value": [{"if": {"hand_lacks": "T0", "hand_count": {"of": "trumps", "max": 1}}, "any": ["T1"]}], "source": "[R] Torino 1787, p. 34 (rule 38): «eccetto che Bagatto sia solo, senza il Folle»: «solo» is read as the only trump of the hand, as Dummett 1980, p. 259 reads this rule («neither the Folle nor any other trump»). Revision 1 read it as «holding no Fool». The exception for the Fool «in un sol caso … vola» is not played (see left_out). Other reading: no exception, as the rules of 1830 have it (Dummett, p. 259).", "alt": []},
+					"allowed_exceptions": {"value": [{"if": {"hand_lacks": "T0", "hand_count": {"of": "trumps", "max": 1}}, "any": ["T1"]}], "source": "[R] Torino 1787, p. 34 (rule 38): «eccetto che Bagatto sia solo, senza il Folle»: «solo» is read as the only trump of the hand, as Dummett 1980, p. 259 reads this rule («neither the Folle nor any other trump»). Revision 1 read it as «holding no Fool». The exception for the Fool «in un sol caso … vola» is not played (see left_out). Other reading (alt []): no exception, as the rules of 1830 have it for Permesso for three to five (Regole inalterabili, Torino 1830, N.° 8, p. 22: «Lo scarto dei tarocchi di qualunque specie è proibito come quello degli onori di Re, Angelo, Bagatto, Folle ec.»; Dummett 1980, p. 259).", "alt": []},
 					"counts_for": {"value": "discarder", "alt": "discarder_unless_no_tricks", "source": "[R] Torino 1787, p. 21, rule 10 (for every game), lists among the things to be agreed before the deal whether a player «avendo o il Folle, o lo scarto» loses the «vola»: it supposes that a player with no trick may keep his discard, and no Turin book prints the contrary for a game with one discard. Pages 59-60 (Permesso for three) and p. 77 (seven, one card left for the discard) do not say whose points the discard joins; ours: the side of the player who put it away, the dealer. Other reading: a side with no trick gives the discard to the taker of the last trick. That a player with no trick loses his discard is printed only in Prammatica [1846], pp. 24-25, n. 15 «Mittigati in due collo scarto compito», a game for two: «La così detta vola … perde i punti dei due scarti, tanto piccolo che grande», and the Fool with them («e con essi anche il Folle»); the page does not say who gains them. Dummett 1980, p. 259 gives a rule for it («they must surrender the discarded cards to the player or side winning the last trick») and names no source. See OPEN_QUESTIONS.md, question 1.", "replace": {"with":["expert","document","bots"],"what":"the discard of a player who won no trick: kept or lost","q":1}},
 					"announce": {"value":"ho_scartato","source":"[D] Torino 1787, p. 60: «distintamente, e chiaramente ho scartato: … più non potrai cambiar alcuna carta»."}
 				},

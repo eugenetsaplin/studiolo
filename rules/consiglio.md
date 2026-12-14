@@ -1,6 +1,6 @@
 # Council (Consiglio)
 
-4 players. In the book of 1787: p. 97. Status: playable, with decisions of ours where the book is silent. Rules revision 14.
+4 players. In the book of 1787: p. 97. Status: playable, with decisions of ours where the book is silent. Rules revision 15.
 
 This game is written as [Partita for four](partita_4.md) with differences.
 
@@ -114,13 +114,14 @@ This step: *Documented: from the book, p. 89.*
 
 ## Not played yet
 
-- **Consiglio castrato.** Not played: the book of 1787 knows no castrato form, and the pages of the Prammatica have not been compared with this file point by point. *Documented: Dummett 1980, p. 263: the castrato form of Consiglio is «mentioned only in RI» (the rules of 1830). Prammatica [1846], pp. 28-32 gives its own rules of Consiglio.* <!-- left_out: consiglio_castrato -->
+- **Consiglio castrato.** Not played: the book of 1787 knows no castrato form, and the pages of the Prammatica have not been compared with this file point by point. *Documented: Regole inalterabili, Torino 1830, N.° 16, p. 39: Consiglio castrato, without the twenty-four small cards, with lines of 33 and 63 «compreso il Bagatto ultimo» (Dummett 1980, p. 263: «mentioned only in RI»). Prammatica [1846], pp. 28-32 gives its own rules of Consiglio.* <!-- left_out: consiglio_castrato -->
 - **Go alone.** The table has no lone contract at Partita, so nobody can go alone; no penalty is needed. *Documented: Torino 1787, p. 89: «non sarà lecito poi, giuocando in Partita, di andar a solo mai».* <!-- left_out: go_alone -->
 - **Marcio vola premiums.** Not in the 1787 book; the stake is the agreed simple sum. *Our reading: Dummett 1980, p. 261 (his guesses, not printed in the book): a double payment when the loser has fewer than 18 points, a triple for a vola, an extra for each five points.* <!-- left_out: marcio_vola_premiums -->
 - **Fool discard for vola.** Vola is not played (open question 13); the exception is not offered. *Documented: Torino 1787, p. 34 (rule 38): the Fool may be put away «in un sol caso … guadagnar la partita vola»; Turin 1880, p. 9: «as peul dcò scartesse quand ch'a iè la certëssa d'fè la vola»; Dummett 1980, p. 259 reads the same.* <!-- left_out: fool_discard_for_vola -->
 - **Milan 1794.** Customs of Milan, not of Turin: the book of 1787 decides for its own games (a revoke pays the simple game to all, p. 33; kings may not be discarded, p. 90; the pairs are fixed, p. 88). Recorded so that the difference is seen; not played. *Documented: Per chi tarocca, Milan, 1794 (the neighbours of the Turin game): a revoke costs ten points of the count, «ordinariamente porta la penale di soli dieci punti» (p. 21); no trump may be discarded, «Se chi scarta scartasse un onore, od un tarocco perderà dieci punti» (pp. 23-24), while a king in the discard is ordinary play (p. 36); the partners change in the course of an evening (pp. 13, 31); one card turned by accident in the deal is no misdeal, «si volta per accidente una carta, non si va a monte» (p. 17).* <!-- left_out: milan_1794 -->
 - **Partners consult.** Played in part only: the view shows each partner's cards to the other, but the table has no consultation of its own (the talk goes on outside the program) and a bot partner takes no advice. The penalty for a sign to the partner, inherited from Partita, does not bind partners here: advice between partners is allowed (penalties[signal]). *Documented: Torino 1787, p. 97: «le due persone, che sono insieme, seggono vicine, e mostransi il giuoco, e si consultano liberamente»: the partners sit side by side, show each other their cards and consult freely.* <!-- left_out: partners_consult -->
 - **Best cut names dealer.** Not played: the table has no choice for the winner of the cut; the first dealer is the one the table gives (seats.first_dealer best_cut says only that he is the one who cut best). Revision 11. *Documented: Torino 1787, p. 89: whoever cuts best of the other three «comanda agli altri di fare»: he deals himself («o fa, mischia, e scarta egli stesso») or tells whom he likes to deal; Torino [1846], part I, p. 35, says the same.* <!-- left_out: best_cut_names_dealer -->
+- **Consiglio 1830.** Not played: another form of the game, later than the book of 1787, where the two partners consult as equals (p. 97) and there is no Bagatto ultimo. *Documented: Regole inalterabili, Torino 1830, N.° 15, pp. 36-38: Consiglio is dealt in packets of five and four («con tre volte cinque, ed una quattro formano il completo di diciannove tarocchi caduno con due di scarto al distributore», p. 36); the leading player of a side directs his partner: «Qualunque siasi la giuocata fatta dal secondo e scesa sulla tavola, sarà sempre nulla se non è ordinata dal primo che la cambierà a piacimento» (pp. 37-38); it has a Bagatto ultimo, a revoke fine of thirty points while the Bagatto is alive (p. 38) and a line of 66, named in the rule on a misdeal in the last deal: reached by both sides, it «rende pace, epperciò indecisa la vincita della coda» (p. 37).* <!-- left_out: consiglio_1830 -->
 
 ## Sources
 
@@ -130,6 +131,7 @@ This step: *Documented: from the book, p. 89.*
 | Dummett (1980) | Michael Dummett, The Game of Tarot, London: Duckworth, 1980, chapter XIII «Tarocco in Piedmont and Lombardy», pp. 258-279 | held |
 | Torino [1846], part I | L. B., Il giuocatore di tarocchi al tavoliere, part I (Grammatica del giuocatore), Torino, Serra, [1846] | held |
 | Prammatica [1846] | L. B., Prammatica del giuocatore di tarocchi ossia regole indispensabili per gli amatori di simile passatempo, Torino, Serra, [1846] | held |
+| Regole inalterabili (1830) | Carlo O., Regole inalterabili per tutti i giuochi di tarocco detti di commercio, Torino, Stamperia Reale, 1830 | held |
 | Turin 1880 | C. C. Tarocaire, La partia a taroch an quatr. Regolament e caprissi, Turin, Stamperia Leteraria, 1880 | held |
 
-Generated from `rulesets/consiglio.json`, rules revision 14. Do not edit: change the game file.
+Generated from `rulesets/consiglio.json`, rules revision 15. Do not edit: change the game file.

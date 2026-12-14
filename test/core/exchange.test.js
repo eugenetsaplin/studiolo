@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { permesso, drive, start, replays } from './contract-helpers.js';
-import { allCards, checkConserved } from './helpers.js';
+import { allCards, checkConserved, load } from './helpers.js';
 
 const SQ = 'swords:Q';
 const CQ = 'coins:Q';
@@ -31,6 +31,31 @@ test('the declarer may lay the Fool, not a King or the Bagatto', () => {
 	assert.ok(!h.legal(1).some((a) => a.type === 'lay_done'), 'nothing laid yet: no stopping');
 	assert.deepEqual(h.toAct(), [1]);
 	assert.deepEqual(h.legal(0), []);
+});
+
+// revision 15: the alt exchange.allowed_exceptions [] (Regole inalterabili, Torino 1830): no exception, the Fool is barred in the exchange too
+test('with the alt allowed_exceptions [] the Fool may not be laid down in the exchange (the main reading may); the alt reaches Permesso for four to seven and Chiamare il Re', () => {
+	const alt = { alts: ['hand.phases[exchange].settings.allowed_exceptions'] };
+	const wants = [[BQ], ['T0', 'swords:K', 'T1'], [SQ, CQ]];
+	const layable = (game) => {
+		const { h } = start(game, wants, [28, 25, 25], 0, 'k2-alt-fool');
+		drive(h, 'bidding', {}, [BQ, SQ, CQ, 'T0']);
+		drive(h, 'exchange', { 1: 'three' });
+		assert.equal(h.s.declarer, 1);
+		assert.ok(h.s.hands[1].includes('T0'), 'the declarer holds the Fool');
+		return { h, cards: h.legal(1).filter((a) => a.type === 'lay_down').map((a) => a.card) };
+	};
+	assert.ok(layable(load('permesso_3', 3)).cards.includes('T0'), 'main reading: the Fool may be laid down');
+	const { h, cards } = layable(load('permesso_3', 3, alt));
+	assert.ok(cards.length > 0 && !cards.includes('T0'), 'alt: the Fool is not offered');
+	assert.ok(!cards.includes('swords:K') && !cards.includes('T1'));
+	assert.equal(h.apply(1, { type: 'lay_down', card: 'T0' }).ok, false, 'alt: laying the Fool is refused');
+	assert.ok(h.apply(1, { type: 'lay_down', card: cards[0] }).ok);
+	for (const [id, n] of [['permesso_4', 4], ['permesso_5', 5], ['permesso_6', 6], ['permesso_7', 7], ['chiamare_il_re', 4]]) {
+		const set = (g) => g.plan.find((e) => e.id === 'exchange').set.allowed_exceptions;
+		assert.deepEqual(set(load(id, n, alt)), [], id + ': the alt is played');
+		assert.notDeepEqual(set(load(id, n)), [], id + ': the main reading keeps the exception');
+	}
 });
 
 test('lay three, call three from two holders: the gifts come by the seed, once', () => {

@@ -1,5 +1,5 @@
-// Venticinque for two, the example of Torino 1787, p. 54 (27 against 28, the Fool's card paid): with the discard counted for the dealer
-// the sides end 28 : 29.5, with the other reading (discard counts_for nobody) 28 : 28. The chosen `nobody` must beat count.dealer_forfeit.
+// Venticinque for two, the example of Torino 1787, p. 54 (27 against 28, the Fool's card paid): since revision 15 the main reading is the
+// discard counted for nobody, the sides end 28 : 28; the alt `discarder` counts it for the dealer, 28 : 29.5. The chosen `nobody` must beat count.dealer_forfeit.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { load, newH } from './lib.mjs';
@@ -31,10 +31,12 @@ function play(g) {
 	return h;
 }
 
-test('venticinque for two: the main reading counts the discard for the dealer (28 : 29.5), the other reading leaves it out (28 : 28)', () => {
+test('venticinque for two: the main reading leaves the discard out (28 : 28, a tie), the alt discarder counts it for the dealer (28 : 29.5)', () => {
 	const main = play(load('venticinque', 2));
-	assert.deepEqual(Object.values(main.result().sidePoints).map((x) => x / 12), [28, 29.5]);
+	assert.deepEqual(Object.values(main.result().sidePoints).map((x) => x / 12), [28, 28]);
+	assert.equal(main.result().breakdown[1].discard, 0);
+	assert.deepEqual(main.result().winners, []);
 	const other = play(load('venticinque', 2, { alts: ['hand.phases[discard].settings.counts_for'] }));
-	assert.deepEqual(Object.values(other.result().sidePoints).map((x) => x / 12), [28, 28]);
-	assert.equal(other.result().breakdown[1].discard, 0);
+	assert.deepEqual(Object.values(other.result().sidePoints).map((x) => x / 12), [28, 29.5]);
+	assert.deepEqual(other.result().winners, [1]);
 });

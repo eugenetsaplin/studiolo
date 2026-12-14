@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { king, drive, start, replays } from './contract-helpers.js';
-import { checkConserved } from './helpers.js';
+import { checkConserved, load } from './helpers.js';
 
 const KINGS = ['swords:K', 'batons:K', 'cups:K', 'coins:K'];
 const QUEENS = ['swords:Q', 'batons:Q', 'cups:Q', 'coins:Q'];
@@ -95,6 +95,34 @@ test('a partner is secret until his card is played; then everybody knows', () =>
 	assert.ok(replays(game, init, h) || true);
 	while (!h.isOver()) h.apply(h.toAct()[0], h.legal(h.toAct()[0])[0]);
 	checkConserved(h);
+});
+
+// revision 15: the alt call_partner.secret false: the partner is made known at the call, as the other side of the table sees it
+test('with the alt secret false the holder of the called King is known to everybody at the call', () => {
+	const call = (game) => {
+		const { h } = start(game, [['swords:K', 'batons:K', 'cups:K'], [], [], []].map((x, i) => (i === 2 ? ['coins:K'] : x)), [21, 19, 19, 19], 0, 'k2-open');
+		drive(h, 'bidding', {}, COURTS.concat(['T0', 'T1']));
+		drive(h, 'call_partner');
+		const res = h.apply(0, { type: 'call_partner', card: 'coins:K' });
+		assert.ok(res.ok);
+		return { h, res };
+	};
+	const main = call(king());
+	assert.ok(!main.res.events.some((e) => e.e === 'partner_revealed'));
+	assert.deepEqual(main.h.view(1).call, { card: 'coins:K', revealed: false, partner: null });
+	const alt = call(load('chiamare_il_re', 4, { alts: ['hand.phases[call_partner].settings.secret'] }));
+	const ev = alt.res.events.find((e) => e.e === 'partner_revealed');
+	assert.ok(ev && ev.seat === 2, 'the reveal comes at the call, naming the holder');
+	assert.equal(alt.h.s.secret, null);
+	assert.deepEqual(alt.h.sides().of, [0, 1, 0, 1]);
+	for (const seat of [0, 1, 2, 3]) {
+		assert.deepEqual(alt.h.view(seat).call, { card: 'coins:K', revealed: true, partner: 2 });
+		assert.deepEqual(alt.h.view(seat).sides.of, { 0: 0, 1: 1, 2: 0, 3: 1 });
+	}
+	let guard = 0;
+	while (!alt.h.isOver() && guard++ < 300) alt.h.apply(alt.h.toAct()[0], alt.h.legal(alt.h.toAct()[0])[0]);
+	assert.ok(alt.h.isOver());
+	checkConserved(alt.h);
 });
 
 test('calling one\'s own King: he plays alone, 1 against 3, and nobody knows until it is played', () => {
