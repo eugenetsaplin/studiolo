@@ -8,13 +8,13 @@ You do not have to answer a whole question. A page number, a memory of how your 
 
 ## 1. Two books we are looking for
 
-**Note of 14 December 2026.** We have found and read the first of the two, in the Oxford copy, and collated it with our questions in rules revision 15. The almanac for 1831 is still wanted.
+**Note of 14 December 2026.** We have found and read the first of the two, in the Oxford copy, and collated it with our questions in rules revision 15. The almanac for 1831 was wanted as a second way to this text. We no longer look for it.
 
 **Carlo O..., «Regole inalterabili per tutti i giuochi di tarocco detti di commercio».** Torino: Stamperia Reale, 1830, in-16, 40 pages. The record is in A. Lensi, *Bibliografia italiana di giuochi di carte*, Firenze, 1892, no. 155: «Contiene le regole di varii giuochi di tarocco». We read it whole in the Oxford copy, Bodleian Library, shelfmark Jessel f.937, and collated it with the 38 questions of our list in revision 15. It is a code of fines («emende») for misdeals, revokes, forbidden discards and signals in sixteen games, and it takes the games themselves as known, as Michael Dummett says (*The Game of Tarot*, 1980, p. 258). It decides none of the questions, supports our value in six, leans weakly to the other reading in two, is silent on twenty-four and differs from our files in six.
 
 **«Almanacco per l'anno 1831 contenente le regole inalterabili per tutti i giuochi di tarocco detti di commercio».** Torino: Gaetano Balbino, 40 pages. We know it from one line in a list of Franco Pratesi («Documents on Playing Cards in Piedmont», 1994); the line names no library.
 
-If you can read the almanac in a library, know of a copy, or know a later book that reprints these rules, tell us. We use only copies that may lawfully be read and shared.
+If you know of a copy of the almanac all the same, tell us: it would show whether the rules were reprinted unchanged. We use only copies that may lawfully be read and shared.
 
 ## 2. How does your table rule this?
 
