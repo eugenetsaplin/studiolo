@@ -1,0 +1,17 @@
+{
+ "game": "sedici_2",
+ "deals": 200,
+ "seed": "cv-2026-12",
+ "viaSolverPath": {
+  "identicalCreditMarginDecisions": 119,
+  "identicalCredit": 176,
+  "of": 200
+ },
+ "directUnhashedSeed": {
+  "identicalCreditMarginDecisions": 200,
+  "identicalCredit": 200,
+  "of": 200,
+  "firstDifferences": []
+ },
+ "explanation": "The lab hands a module bot the sha256 print of the decision seed (tools/botlab/solver.mjs solverSeed) and a cloned view. normal reads the seed for its sampling, so with the print it draws other random numbers than the control game. With the unhashed seed the two games are the same."
+}

@@ -1,0 +1,11 @@
+{
+ "deals": 50,
+ "normalAsLevelCandidate": {
+  "creditEqualsStoredB": 50,
+  "creditMarginDecisionsAeatEqual": 50
+ },
+ "easyForComparison": {
+  "creditEqualsB": 43,
+  "creditMarginDecisionsEqual": 16
+ }
+}

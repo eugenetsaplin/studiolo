@@ -1,0 +1,162 @@
+{
+ "sedici_2": {
+  "main": {
+   "n": 1000,
+   "meanB": 0.46,
+   "zB": -2.54,
+   "meanMargin": -1.179,
+   "zMargin": -3.19,
+   "ties": 0
+  },
+  "train": {
+   "n": 2000,
+   "meanB": 0.514,
+   "zB": 1.25,
+   "meanMargin": 0.382,
+   "zMargin": 1.41,
+   "ties": 0
+  },
+  "cellMeansMain": {
+   "dealer0_A0": 0.484,
+   "dealer1_A1": 0.436,
+   "dealer0_A1": 0.46,
+   "dealer1_A0": 0.46
+  },
+  "cellMeansTrain": {
+   "dealer0_A0": 0.494,
+   "dealer1_A1": 0.494,
+   "dealer0_A1": 0.54,
+   "dealer1_A0": 0.528
+  },
+  "shareWhenAdeals": 0.46,
+  "shareWhenOtherDeals": 0.46
+ },
+ "trentuno": {
+  "main": {
+   "n": 1000,
+   "meanB": 0.499,
+   "zB": -0.06,
+   "meanMargin": -0.284,
+   "zMargin": -0.54,
+   "ties": 0
+  },
+  "train": {
+   "n": 2000,
+   "meanB": 0.5135,
+   "zB": 1.21,
+   "meanMargin": 0.751,
+   "zMargin": 1.99,
+   "ties": 0
+  },
+  "cellMeansMain": {
+   "dealer0_A0": 0.488,
+   "dealer1_A1": 0.48,
+   "dealer0_A1": 0.528,
+   "dealer1_A0": 0.5
+  },
+  "cellMeansTrain": {
+   "dealer0_A0": 0.544,
+   "dealer1_A1": 0.5,
+   "dealer0_A1": 0.49,
+   "dealer1_A0": 0.52
+  },
+  "shareWhenAdeals": 0.484,
+  "shareWhenOtherDeals": 0.514
+ },
+ "venticinque": {
+  "main": {
+   "n": 1000,
+   "meanB": 0.473,
+   "zB": -1.71,
+   "meanMargin": -0.558,
+   "zMargin": -1.17,
+   "ties": 0
+  },
+  "train": {
+   "n": 2000,
+   "meanB": 0.5005,
+   "zB": 0.04,
+   "meanMargin": -0.045,
+   "zMargin": -0.13,
+   "ties": 0
+  },
+  "cellMeansMain": {
+   "dealer0_A0": 0.604,
+   "dealer1_A1": 0.62,
+   "dealer0_A1": 0.32,
+   "dealer1_A0": 0.348
+  },
+  "cellMeansTrain": {
+   "dealer0_A0": 0.654,
+   "dealer1_A1": 0.652,
+   "dealer0_A1": 0.348,
+   "dealer1_A0": 0.348
+  },
+  "shareWhenAdeals": 0.612,
+  "shareWhenOtherDeals": 0.334
+ },
+ "morto": {
+  "main": {
+   "n": 1000,
+   "meanB": 0.5105,
+   "zB": 0.67,
+   "meanMargin": 0.961,
+   "zMargin": 1.32,
+   "ties": 15
+  },
+  "train": {
+   "n": 2000,
+   "meanB": 0.503,
+   "zB": 0.27,
+   "meanMargin": 0.686,
+   "zMargin": 1.34,
+   "ties": 28
+  },
+  "cellMeansMain": {
+   "dealer0_A0": 0.668,
+   "dealer1_A1": 0.702,
+   "dealer0_A1": 0.338,
+   "dealer1_A0": 0.334
+  },
+  "cellMeansTrain": {
+   "dealer0_A0": 0.681,
+   "dealer1_A1": 0.645,
+   "dealer0_A1": 0.337,
+   "dealer1_A0": 0.349
+  },
+  "shareWhenAdeals": 0.685,
+  "shareWhenOtherDeals": 0.336
+ },
+ "baronetti": {
+  "main": {
+   "n": 1000,
+   "meanB": 0.498,
+   "zB": -0.13,
+   "meanMargin": 0.016,
+   "zMargin": 0.02,
+   "ties": 0
+  },
+  "train": {
+   "n": 2000,
+   "meanB": 0.4915,
+   "zB": -0.76,
+   "meanMargin": -0.023,
+   "zMargin": -0.05,
+   "ties": 0
+  },
+  "cellMeansMain": {
+   "dealer0_A0": 0.432,
+   "dealer1_A1": 0.52,
+   "dealer0_A1": 0.536,
+   "dealer1_A0": 0.504
+  },
+  "cellMeansTrain": {
+   "dealer0_A0": 0.53,
+   "dealer1_A1": 0.444,
+   "dealer0_A1": 0.51,
+   "dealer1_A0": 0.482
+  },
+  "shareWhenAdeals": 0.476,
+  "shareWhenOtherDeals": 0.52
+ }
+}
