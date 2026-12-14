@@ -26,7 +26,7 @@ It is the restorer's rule applied to games: what we add must be recognisable as 
 
 ## Where we stand
 
-Rules revision 15, December 2026 (release 1, with its DOI, holds revision 4):
+Rules revision 15, December 2026 (release 2, with its DOI, holds this revision; release 1 holds revision 4):
 
 - 21 game files: one per game, and one per number of players where the deal differs.
 - 988 rules: 556 documented, 330 our readings, 102 where the sources are silent.
@@ -185,6 +185,6 @@ Use the texts and rule files freely, name us, and link here. The code may be use
 
 Two things are not ours to license. The quotations from the sources belong to their authors and publishers. The cards in the banner are «Cary-Yale Visconti tarocchi, Milan, 1440s. Beinecke Library, Yale University (open access)».
 
-Suggested citation: Tsaplin, E. (2026). *Studiolo: the tarot games of the 1787 Turin rulebook* (release 1, rules revision 4). Zenodo. <https://doi.org/10.5281/zenodo.24476761>. See [`CITATION.cff`](CITATION.cff).
+Suggested citation: Tsaplin, E. (2026). *Studiolo: the tarot games of the 1787 Turin rulebook* (release 2, rules revision 15). Zenodo. <https://doi.org/10.5281/zenodo.24476760>. See [`CITATION.cff`](CITATION.cff).
 
 Each release is archived at Zenodo under its own DOI: name the release and the rules revision you used. One permanent DOI always leads to the latest release: <https://doi.org/10.5281/zenodo.24476760>.
