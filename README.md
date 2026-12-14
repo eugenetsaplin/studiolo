@@ -28,7 +28,7 @@ It is the restorer's rule applied to games: what we add must be recognisable as 
 
 Rules revision 15, December 2026 (release 2, with its DOI, holds this revision; release 1 holds revision 4):
 
-- 21 game files: one per game, and one per number of players where the deal differs.
+- 21 game files for 13 games: one per game, and one per number of players where the deal differs.
 - 988 rules: 556 documented, 330 our readings, 102 where the sources are silent.
 - 38 questions on the list: 15 still open, 15 settled by a decision of the project, 8 closed.
 - The rules engine plays all 21 game files today. The rules engine, the bots and the bot lab are in this repository.
