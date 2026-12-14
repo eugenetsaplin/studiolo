@@ -55,12 +55,12 @@ How it works:
 Which rules each side plays:
 
 - Our engine plays our game files for Venticinque and Morto.
-- For Venticinque the Steam core plays its own rule file. Our game file for Venticinque was carried over from it word for word.
+- For Venticinque the Steam core plays its own rule file. Our game file for Venticinque was carried over from it word for word; since revision 15 it differs in one rule, the dealer's discard in the count.
 - For Morto the Steam core plays its own rule file with its settings set from our game file. Our Morto follows the 1787 book and differs from the Steam Morto. Settings of our file that the Steam core cannot set are played its own fixed way.
 
 So the comparison uses the Steam game's own rules, not our published game files alone.
 
-At revision 2: Venticinque, 10,000 of 10,000 hands agree; Morto, 2,000 of 2,000 hands agree. Revisions 3 and 4 changed no rule, and the comparison gave the same numbers after each. At revision 12 it gives them again: 10,000 of 10,000 and 2,000 of 2,000. At revision 14, after the changes to the count, the same.
+At revision 2: Venticinque, 10,000 of 10,000 hands agree; Morto, 2,000 of 2,000 hands agree. Revisions 3 and 4 changed no rule, and the comparison gave the same numbers after each. At revision 12 it gives them again: 10,000 of 10,000 and 2,000 of 2,000. At revision 14, after the changes to the count, the same. Revision 15 takes the dealer's discard out of the count of Venticinque for two (50 cards); the Steam core counts it for the dealer, as our file did until revision 14. So at revision 15 the comparison at Venticinque plays the other reading of our file, the count for the dealer: 10,000 of 10,000 hands agree, and at Morto 2,000 of 2,000. With the reading that is now played, the points differed in every one of the 1,000 hands we compared, as they must.
 
 This tells us that two programs, written apart, play the same hands the same way. It does not test the deal, and it does not tell us that the rules are those of the book.
 

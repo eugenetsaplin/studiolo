@@ -43,7 +43,7 @@ A leaf marked [R] or [S] is a placeholder, not history.
 
 A rule is [D] when the named source prints it, and we can give the page. Three points follow.
 
-- [D] means printed in the source the leaf names. A leaf can be [D] on a later source. For example, in Venticinque for three the leaf for the sides begins «[D] Dummett 1980, p. 260 (after RI)». It says what Dummett prints. It does not say that the 1787 book prints it.
+- [D] means printed in the source the leaf names. A leaf can be [D] on a later source. For example, in Venticinque for three the leaf for the sides begins «[D] Torino [1846], part I, p. 34». It says what that book prints. It does not say that the 1787 book prints it.
 - A passage we can read in part is not enough for [D]. In Partita for four, the 1787 book (p. 89) gives the words «Chi coppa meglio» for who deals at the start, and we read the passage in part. The leaf stood as [R] until revision 2, when the same passage, whole in Torino [1846], part I, p. 35, turned it into [D].
 - A number in a source string always carries its page.
 

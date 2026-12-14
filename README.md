@@ -18,7 +18,7 @@ Every rule we write down carries its source, its page, and one of three marks.
 |---|---|
 | **[D] documented** | The rule is printed in the named source. |
 | **[R] our reading** | The source is ambiguous, or two sources disagree. This is how we read it. |
-| **[S] sources silent** | No source we hold says anything. This is our decision, made so that the game can be played. |
+| **[S] sources silent** | No source of the period that we hold prints the rule. This is our decision, made so that the game can be played; where it follows a modern reconstruction, Dummett's, the leaf says so. |
 
 A rule marked [R] or [S] is a placeholder, not history. Where a dispute matters for play, the rule also records the alternative we did not take and what could settle the question: a document, an expert, mathematics, statistics from bots, or people at a table.
 
@@ -26,10 +26,10 @@ It is the restorer's rule applied to games: what we add must be recognisable as 
 
 ## Where we stand
 
-Rules revision 14, November 2026 (release 1, with its DOI, holds revision 4):
+Rules revision 15, December 2026 (release 1, with its DOI, holds revision 4):
 
 - 21 game files: one per game, and one per number of players where the deal differs.
-- 988 rules: 563 documented, 329 our readings, 96 where the sources are silent.
+- 988 rules: 556 documented, 330 our readings, 102 where the sources are silent.
 - 38 questions on the list: 15 still open, 15 settled by a decision of the project, 8 closed.
 - The rules engine plays all 21 game files today. The rules engine, the bots and the bot lab are in this repository.
 
@@ -50,7 +50,7 @@ Rules revision 14, November 2026 (release 1, with its DOI, holds revision 4):
 | [`test/`](test/) | The tests of the engine, the bots and the tools. |
 | [`examples/`](examples/) | Worked examples: a rule file, a played hand, a measurement, a check of the deal. |
 | [`problems/`](problems/) | Open problems for people who program or count, each with the commands to start. |
-| [`solutions/`](solutions/) | Solutions of the problems, each with its report. For now one: [a bot for card 001](solutions/001-stronger-opponent/outside-check/REPORT.md). |
+| [`solutions/`](solutions/) | Solutions of the problems, each with its report. For now two: [a bot for card 001](solutions/001-stronger-opponent/outside-check/REPORT.md) and [a first measurement of two control variates](solutions/who-plays-better/control-variates/REPORT.md). |
 
 The journal and the documents name commands and tools. Most of them are here now, so that anyone can repeat our numbers. A few are not: they need parts that are not in this repository.
 
@@ -132,6 +132,8 @@ Revision 13 changes no rule and no mark. Six source lines named notes of the pro
 
 Revision 14 follows a third outside check: of the 21 game files, the engine and the rules pages against the books. Each remark was read against the page images or reproduced on the engine; of the 208 remarks on the game files, 110 held in full and 70 in part. One rule changes its value. A plain card counted one by one is worth 1 at Sedici and in the form of four cards of Meno, not 0: the Turin book of 1846 speaks of Sedici and Trent'uno in one sentence (*Prammatica*, p. 12; Torino [1846], part I, pp. 30 and 37), and until now our Sedici counted 0 and our Trent'uno 1. The value 0 stays as the other reading. The same reading closes a problem we had put to others: in the short form of Meno for three, 44 % of the hands ended with several winners, and we asked whether that was the game or our misreading. With a plain card worth 1 it is 21.5 %. The engine had errors of its own that a player could see. At Mitigati for two a declaration made after one's own first card was counted without that card (1787, p. 86). The Fool was exchanged for a card between two partners of one side. The lines of the score on the table did not always add up to its total. Counted by threes, a hand in which the owner of the Fool took no trick made 79 points out of a pack of 78. These are repaired, and the journal describes each. On the first reading of the check we were ready to change two more values, and to take the Fool and the discard from a player who took no trick, after the *Prammatica* of 1846. A second reading, made to refute the first, went back to the book of 1787, which as we read it lets him keep both (pp. 21 and 50). The values stay, and the rule of 1846 stands beside them as the other reading. The revision also says when we count a game as finished, and what can still change a finished rule: a new document, the argument of a specialist, or a defect met by a live player.
 
+Revision 15 reads the rules of 1830 whole: *Regole inalterabili per tutti i giuochi di tarocco detti di commercio* (Torino, Stamperia Reale, 1830), in the Oxford copy (Bodleian Library, Jessel f.937). It is a code of fines («emende») for misdeals, revokes, forbidden discards and signals in sixteen games, and it takes the games themselves as known. We collated it with the 38 questions of our list. It decides none of them, supports the value we play in six, leans weakly to the other reading in two (questions 29 and 32), is silent on twenty-four and differs from our files in six. One rule changes its value. At Venticinque for two the dealer's discard now counts for nobody: 50 cards are in the count, not 53. The argument came from a reader, Mikhail Romanov (@UBTdev), and we checked it against pp. 51-56 of the book of 1787. The example of p. 54, in which one player has 27 points and the other 28 and the Fool, adds up at 50 cards if 27 and 28 are counts of full pairs. The count of 53 cards stays as the other reading: pp. 21 and 54-55 speak for it, and the book never says whose the discard is. We measured it on robots, not on people: 1,000 deals of the lab's robot `normal` against itself (not the program that plays at the site's table for two), the same deals under both readings. At 50 cards the dealer wins 59.1 % of the hands, 2.6 % are tied and he loses 38.3 %; at 53 cards he wins 63.9 %, none is tied and he loses 36.1 %; the result of the hand differs in 16.4 % of the deals. In the six places where the code differs, the values stay and the code stands beside them as the second reading. Two of these second readings are new, and the engine can play them. The code bars the Fool from the discard of Permesso, and for Chiamare il Re it refers to the games before it (N.° 8, p. 22; N.° 6, p. 19); read for the exchange as well, the Fool may not be laid down there. And in Chiamare il Re «Il Re chiamato sarà obbligato di farsi conoscere prima d'incominciare la partita» (N.° 6, p. 19): the partner is known to all before play begins.
+
 ## How you can help
 
 - **You know a source we lack.** We list what we are looking for.
@@ -150,6 +152,7 @@ Revision 14 follows a third outside check: of the 21 game files, the engine and 
 ## Sources
 
 - *Primi elementi e regole del giuoco de' tarocchi*, Torino, Soffietti, 1787. We work from a study copy that the Biblioteca Sormani (Milan) supplied free of charge through the IHR Library, University of London. We may not pass the scan on. Ask the library: that is how we got ours.
+- *Regole inalterabili per tutti i giuochi di tarocco detti di commercio*, Torino, Stamperia Reale, 1830. We read the copy of the Bodleian Library, Oxford (Jessel f.937).
 - L. B., *Il giuocatore di tarocchi al tavoliere*, Torino, Serra, [1846].
 - Michael Dummett, *The Game of Tarot*, London: Duckworth, 1980, chapter XIII, «Tarocco in Piedmont and Lombardy».
 
@@ -166,7 +169,7 @@ Petri Games is a small studio. Reading the scans, writing the rule files, buildi
 
 ## Thanks
 
-- Mikhail Romanov ([@UBTdev](https://github.com/UBTdev)) followed the engine page on a clean copy with a stopwatch and named the three places where it stopped a reader ([#9](https://github.com/eugenetsaplin/studiolo/issues/9)). The page was changed after his report.
+- Mikhail Romanov ([@UBTdev](https://github.com/UBTdev)) followed the engine page on a clean copy with a stopwatch and named the three places where it stopped a reader ([#9](https://github.com/eugenetsaplin/studiolo/issues/9)). The page was changed after his report. He also gave the argument from the example of p. 54 that stands behind the count of 50 cards at Venticinque for two (rules revision 15, question 32).
 
 ## Licence and citation
 

@@ -1,6 +1,6 @@
 # 001. A stronger opponent: a solution
 
-This is a bot for the five two-player games that [card 001](../../../problems/001-stronger-opponent/TASK.md) names: Sedici, Trent'uno, Venticinque, Morto and Baronetti. It was written during an outside check of the project in November 2026. It passes the measure of the card. On 1,000 deals of each game on our own seed against `normal` (28 November 2026, rules revision 14) the lower end of the 95 % interval is above 0.52 in three games, Trent'uno, Morto and Baronetti. A move takes at most 64 ms at the 95th percentile and 178 ms at worst on one core (from 20 deals of each game on the seed `tune`).
+This is a bot for the five two-player games that [card 001](../../../problems/001-stronger-opponent/TASK.md) names: Sedici, Trent'uno, Venticinque, Morto and Baronetti. It was written during an outside check of the project in November 2026. It passes the measure of the card. On 1,000 deals of each game on our own seed against `normal` (28 November 2026, rules revision 14) the lower end of the 95 % interval is above 0.52 in three games, Trent'uno, Morto and Baronetti. On 14 December 2026, at rules revision 15, Venticinque was measured again and the lower end is 0.530: the bot clears the line in four games, Trent'uno, Venticinque, Morto and Baronetti (see «Venticinque again» below). At revision 14 a move took at most 64 ms at the 95th percentile and 178 ms at worst on one core (from 20 deals of each game on the seed `tune`); at Venticinque under revision 15 it took 60 ms and 271 ms.
 
 ## The files
 
@@ -62,9 +62,20 @@ The time of a move, from 20 deals of each game on the seed `tune`, one worker th
 | `venticinque` | 42 | 162 | 475 |
 | `baronetti` | 34 | 49 | 618 |
 
-The card asks for a lower end above 0.52 in at least two games, and for a move of at most 0.5 s at the 95th percentile and 2 s at worst. The first is met in three games, the second in all five.
+The card asks for a lower end above 0.52 in at least two games, and for a move of at most 0.5 s at the 95th percentile and 2 s at worst. At rules revision 14 the first is met in three games, the second in all five. At revision 15, with Venticinque measured again, the first is met in four games.
 
 For comparison, the level `strong` of this repository against `normal` at Morto on the same 1,000 deals: 0.504 [0.473..0.535].
+
+## Venticinque again, rules revision 15
+
+Measured on 14 December 2026, **rules revision 15**. We repeated the measure at Venticinque because revision 15 took the dealer's discard out of the count of Venticinque for two: the rows of revision 14 for that game are no longer what the files of this repository give. Revision 15 changed no played value in the other four games (Sedici, Trent'uno, Morto, Baronetti), so their rows above stand.
+
+| Game | Deals, seed | Share, with 95 % interval | Seconds |
+|---|---|---|---|
+| `venticinque` * | 1,000, our own seed | 0.561 [0.530..0.591] | 452 |
+| `venticinque` | 200, `tune` | 0.505 [0.436..0.574] | 90 |
+
+The bot is the same, against `normal`, with 8 worker threads. The first row is the measure of the card: the lower end, 0.530, is above 0.52. The time of a move, from 20 deals on one worker thread, 95th percentile and worst, in ms: 60 and 271.
 
 ## Numbers you can repeat
 
@@ -84,11 +95,11 @@ The command, with `<game>` one of `sedici_2`, `trentuno`, `morto`, `venticinque`
 node tools/botlab.mjs --games <game>:2 --a-bot solutions/001-stronger-opponent/outside-check/bot.mjs --b normal --deals 200 --seed tune --workers 8
 ```
 
-On 200 deals the interval is about 0.14 wide, so this table and the one above do not contradict each other: Venticinque stands at 0.480 here and at 0.549 there. For the measure of the card use `--deals 1000`.
+On 200 deals the interval is about 0.14 wide, so this table and the one above do not contradict each other: Venticinque stands at 0.480 here and at 0.549 there (rules revision 14). At revision 15 the same two measures give 0.505 and 0.561. For the measure of the card use `--deals 1000`.
 
 ## What it does not do
 
-- It does not clear the line in two games. Sedici: 0.521 [0.490..0.552], level with `normal`. Venticinque: 0.549 [0.518..0.580], the lower end is 0.002 under the line.
+- It does not clear the line in one game, Sedici: 0.521 [0.490..0.552], level with `normal`. At rules revision 14 it did not clear it at Venticinque either: 0.549 [0.518..0.580], the lower end 0.002 under the line. At revision 15 Venticinque is 0.561 [0.530..0.591]: the lower end is 0.010 above the line.
 - Outside the games named at the head of «How it plays» it is the library bot, and no stronger.
 - In the five games of the card it also leaves some decisions to the library bot: an action that is neither the play of a card nor a discard (at Baronetti, which card to give for the Fool when there is a choice), and two cases of caution, when the unseen cards do not fill the hand of the opponent or no world could be built.
 - The `level` argument changes nothing in its strength; it is passed on to the library bot and used for nothing else.

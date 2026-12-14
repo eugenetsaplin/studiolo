@@ -2,6 +2,8 @@
 
 14 December 2026. Rules revision 14. The engine, the bots and the rule files were not changed; the scripts and the rows of every deal are in this folder.
 
+Note: the measure was taken at rules revision 14. Revision 15, of the same day, changed the count of Venticinque for two: the dealer's discard is now out of the count. The Venticinque rows below are those of revision 14, and the files of the repository now give other results for that game. No played rule of the other four games changed.
+
 The question is in [`QUESTIONS.md`](../../../QUESTIONS.md), section 3: «How do you tell who plays better?»
 
 ## The question

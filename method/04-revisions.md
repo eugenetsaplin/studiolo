@@ -63,11 +63,11 @@ The misreading was found during the work on revision 2, when the passage was rea
 
 Revision 2 corrects it. It touches Partita for three and for four, Consiglio, Dottore, Chiamare il Re and Permesso. Page 90 of the book says of Partita for four, flatly, «Bagatto non iscartasi».
 
-The leaf in the game file now says all this in its source string. It names the other reading too: no exception at all, as the rules of 1830 have it, according to Dummett (p. 259). That reading stands in `alt`.
+The leaf in the game file now says all this in its source string. It names the other reading too: no exception at all, as the rules of 1830 have it, according to Dummett (p. 259). That reading stands in `alt`. Since revision 15 the leaves cite the book of 1830 itself, by article and page.
 
 The engine was corrected together with this revision. It used to check the exception against the hand at every step of the discard. It now judges the exception on the hand as dealt: otherwise, by putting away another trump beforehand, a player could free the Bagatto.
 
 ## Two other corrections in revision 2
 
-- **Venticinque for three, trumps put away.** In revision 1 we followed the rules of 1830 as Dummett reports them, because we thought the format could not write the rule of the 1846 book. It can. Revision 2 uses the rule of Torino [1846], part I, p. 33.
+- **Venticinque for three, trumps put away.** In revision 1 we followed the rules of 1830 as Dummett reports them, because we thought the format could not write the rule of the 1846 book. It can. Revision 2 uses the rule of Torino [1846], part I, p. 33. Since revision 15 the rule of 1830 is cited from the book itself (N.° 4, p. 16).
 - **Sedici and Trent'uno, an empty pack.** In revision 1 we wrote: gather the cards not yet taken and deal again. This cannot be played, because too few cards remain for another round. Revision 2 closes the hand without payment, one of the two guesses of Dummett (1980, p. 269); the other is to deal all the cards again.
