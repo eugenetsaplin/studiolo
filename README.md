@@ -41,7 +41,7 @@ Rules revision 15, December 2026 (release 2, with its DOI, holds this revision; 
 | [`rulesets/`](rulesets/) | The rule files themselves, machine-readable, with their schema. |
 | [`rulesets/REVISIONS.md`](rulesets/REVISIONS.md) | The journal: every change to every rule, numbered, with its reason. |
 | [`rulesets/OPEN_QUESTIONS.md`](rulesets/OPEN_QUESTIONS.md) | The placeholders, each with its alternatives and with how often the disputed case comes up in play. |
-| [`QUESTIONS.md`](QUESTIONS.md) | Where we are stuck, in plain words: two books we looked for (the first is now read, the second is still wanted), six passages we could not settle, and the problems that wait for a calculation or a program. |
+| [`QUESTIONS.md`](QUESTIONS.md) | Where we are stuck, in plain words: two books we looked for (the first is read, the second is no longer sought), six passages we could not settle, three questions from the rules of 1830, and the problems that wait for a calculation or a program. |
 | [`method/`](method/) | How we look for sources, read them, turn them into rules, and test the result with robots. |
 | [`docs/`](docs/) | The format of a rule file, and the rules it cannot express yet; how the engine and the bots work. |
 | [`core/`](core/) | The rules engine: it reads a rule file and plays a hand by those rules. It knows no game by name. |

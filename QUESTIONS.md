@@ -6,7 +6,7 @@ We restore the rules of the tarot games of a Turin rule book of 1787 and teach a
 
 You do not have to answer a whole question. A page number, a memory of how your table does it, a doubt about the way we put the question: each of these helps. The numbers in square brackets are the numbers of the full list, [`rulesets/OPEN_QUESTIONS.md`](rulesets/OPEN_QUESTIONS.md), where every question has its sources and its other reading.
 
-## 1. Two books we are looking for
+## 1. Two books we looked for
 
 **Note of 14 December 2026.** We have found and read the first of the two, in the Oxford copy, and collated it with our questions in rules revision 15. The almanac for 1831 was wanted as a second way to this text. We no longer look for it.
 
@@ -107,6 +107,16 @@ Sources: Torino 1787, p. 78; Torino [1846], part I, p. 32.
 The payment for a game at 26 points in Bagatt'ultimo [7]. The pack that runs out before anyone has said «fuora» [10]. The dealer in the bidding, and a hand that everyone passes [22]. Going over to «sans prendre» after the auction [36]. The player who is out in the last deal of Venticinque for three [37]. The two who play on at Sedici for three «a scaricare» after the first is out [38].
 
 The rules of 1830 are silent on [10], [36] and [38]. They print no payment for a game at 26 points [7] (N.° 14, pp. 31-34). On [22] they name no general pass; after a hand annulled for a fault the deal goes to the next player (N.° 14, p. 33), which supports our rule on who deals after a hand that is not played out. On the player who is out in the last deal of Venticinque for three [37] they support the duty to play «da fuori», with a fine of five points to each opponent (N.° 4, p. 16); they do not name the lead of a trump.
+
+### Three questions from the rules of 1830
+
+The rules of 1830 decide none of the questions above, and they leave three of their own. These have no number in the full list yet.
+
+1. Is «Mittigati in due col morto» (N.° 12, p. 28) the game that the book of 1787 calls Morto (pp. 57-58)?
+2. Mitigati for two (N.° 13, p. 30): «nominarsi nella prima giuocata unicamente la serie de' tarocchi che si giuoca». What does this mean at the table?
+3. Three rules are not those of the book of 1787: the called King must make himself known (N.° 6, p. 19; the book of 1787 is silent, p. 80); the onoranza of Permesso (N.° 8, p. 22; 1787, p. 67); the Fool barred from the discard of Permesso (N.° 8, p. 22). Did the custom change between 1787 and 1830?
+
+The discussion: [Three questions from the Turin rules of 1830](https://github.com/eugenetsaplin/studiolo/discussions/12).
 
 ## 3. Play and code
 
