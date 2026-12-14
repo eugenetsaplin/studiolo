@@ -35,3 +35,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24476761"
     description: "Release 1, rules revision 4."
+  - type: doi
+    value: "10.5281/zenodo.25204789"
+    description: "Release 2, rules revision 15."

@@ -185,6 +185,6 @@ Use the texts and rule files freely, name us, and link here. The code may be use
 
 Two things are not ours to license. The quotations from the sources belong to their authors and publishers. The cards in the banner are «Cary-Yale Visconti tarocchi, Milan, 1440s. Beinecke Library, Yale University (open access)».
 
-Suggested citation: Tsaplin, E. (2026). *Studiolo: the tarot games of the 1787 Turin rulebook* (release 2, rules revision 15). Zenodo. <https://doi.org/10.5281/zenodo.24476760>. See [`CITATION.cff`](CITATION.cff).
+Suggested citation: Tsaplin, E. (2026). *Studiolo: the tarot games of the 1787 Turin rulebook* (release 2, rules revision 15). Zenodo. <https://doi.org/10.5281/zenodo.25204789>. See [`CITATION.cff`](CITATION.cff).
 
 Each release is archived at Zenodo under its own DOI: name the release and the rules revision you used. One permanent DOI always leads to the latest release: <https://doi.org/10.5281/zenodo.24476760>.
